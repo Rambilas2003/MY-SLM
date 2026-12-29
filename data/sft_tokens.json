@@ -1,0 +1,27 @@
+{
+  "seq_len": 256,
+  "ignore_index": -100,
+  "tokenizer": "tokenizer_real.json",
+  "bos_id": 1,
+  "eos_id": 2,
+  "pad_id": 0,
+  "vocab_size": 8192,
+  "train": {
+    "examples": 113535,
+    "seq_len": 256,
+    "prompt_tokens": 8877314,
+    "response_tokens": 16919129,
+    "skipped_long_prompts": 0,
+    "token_bytes": 58129920,
+    "label_bytes": 58129920
+  },
+  "valid": {
+    "examples": 23005,
+    "seq_len": 256,
+    "prompt_tokens": 1794034,
+    "response_tokens": 3397581,
+    "skipped_long_prompts": 0,
+    "token_bytes": 11778560,
+    "label_bytes": 11778560
+  }
+}

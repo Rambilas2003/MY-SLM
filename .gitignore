@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Model weights and token binaries (large — regenerate with the training scripts)
+*.pt
+*.bin
+checkpoints/
+phone/models/
+
+# Large corpora and raw downloads (regenerate with the prepare_* scripts)
+data/raw/
+data/raw_sft/
+data/train.txt
+data/valid.txt
+**/*.jsonl
+!data/general_story.jsonl
+!data/v2/general_story.jsonl
+
+# Local accounts/sessions database — never publish user data
+app/storyram.db
+
+# Secrets / local config
+app/google_client_id.txt

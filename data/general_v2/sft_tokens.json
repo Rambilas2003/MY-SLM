@@ -1,0 +1,26 @@
+{
+  "seq_len": 256,
+  "ignore_index": -100,
+  "tokenizer": "tokenizer_real.json",
+  "bos_id": 1,
+  "eos_id": 2,
+  "pad_id": 0,
+  "vocab_size": 8192,
+  "mixture": {
+    "general_unique": 854,
+    "general_repeat": 40,
+    "structured_examples": 60000
+  },
+  "train": {
+    "examples": 94160,
+    "response_tokens": 13663283,
+    "token_bytes": 48209920,
+    "label_bytes": 48209920
+  },
+  "valid": {
+    "examples": 150,
+    "response_tokens": 23385,
+    "token_bytes": 76800,
+    "label_bytes": 76800
+  }
+}

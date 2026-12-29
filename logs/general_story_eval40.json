@@ -1,0 +1,721 @@
+{
+  "checkpoint": "checkpoints\\general_story.pt",
+  "step": 733,
+  "val_loss": 4.357589602470398,
+  "summary": {
+    "nonempty": 39,
+    "no_echo": 39,
+    "no_repetition": 36,
+    "eos_stop": 39,
+    "topic": 26
+  },
+  "overall": 24,
+  "total": 39,
+  "cases": [
+    {
+      "case": 1,
+      "instruction": "Write a story about a boy who slapped his boss.",
+      "keywords": [
+        "boy",
+        "boss",
+        "mad"
+      ],
+      "hits": 1,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": false,
+        "eos_stop": true,
+        "topic": false
+      },
+      "pass": false,
+      "output": "Once upon a time there was a boy named Joe. He was three years old and he was very curious. One day, he wanted to explore the world of what would be inside. He started to explore the world, and he felt so excited. Suddenly, he saw a big, scary boy. He picked up the boy's hand and he was very scared. \nJohn couldn't figure out what he was going. He quickly ran to the boy and started to jump. The boy was so fast that he started to run closer to the boy. He had an idea. \nThe boy kept playing all day and looking for more, but the boy was about to stop. He didn't know where he was doing. \nOnce he saw a kind man's mom called out to him. He said he was just eager to be able to see him. \nSo the boy and his mom were amazed at how he was, but he was determined to find out. He ran over to his friends and soon he was feeling the right. \nWhen he arrived at the boy, he was"
+    },
+    {
+      "case": 2,
+      "instruction": "Write a story about a brave cat in a big city.",
+      "keywords": [
+        "cat",
+        "city",
+        "big"
+      ],
+      "hits": 1,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": false
+      },
+      "pass": false,
+      "output": "Once upon a time, there was a small cat named Jack who was a poor. He had a very special special gift that he made him smile on his face. One day he was in a distant castle and he was full of new friends. He was always eager to do something new and had been a peaceful, and new. He was very curious and he wanted to be in his kingdom. The king was very eager to explore the world and explore the world. He was so eager to find something new to do. The sun was full of his kingdom. Jack had been so proud of his story. After a while, he was ready to go into the jungle. The knight was so excited and quickly tried to find some new friends. He was so grateful for his kindness and set off on his adventure."
+    },
+    {
+      "case": 3,
+      "instruction": "Write a story about a girl who found a magic map.",
+      "keywords": [
+        "girl",
+        "map",
+        "magic"
+      ],
+      "hits": 1,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": false
+      },
+      "pass": false,
+      "output": "Once upon a time, there was a young girl named Mary. She was three years old and her parents, were always looking for something special. One day, she decided to take a walk in her bedroom. She saw a bright rainbow, and ran to it with a large sign that said \"rea, I am so excited by what I found! I've found a magical sign and I found an old box!\" She was so excited and couldn't wait to see what it was inside.\nThe girl called out, \"Hello!\" The book replied, \u201cI will help you see. You can find a secret spot where you take it.\u201d With a deep breath and began to explore the world around. \n\nThe girl and her parents were around and found a big, beautiful world filled with bright stones. They even found a special box."
+    },
+    {
+      "case": 4,
+      "instruction": "Write a story about a robot who wants to be a doctor.",
+      "keywords": [
+        "robot",
+        "doctor"
+      ],
+      "hits": 1,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": true
+      },
+      "pass": true,
+      "output": "Once upon a time, there was a robot named Ti. He was always a very special barber, and his favourite robot. One day, Siin, a robot, she had a special robot, a robot and a robot, that was very special and the one day was in his garden the world around him. The robot was an old's robot, but then it began to shine and the king was nervous. He had never seen anything like the robot, but he seemed to listen to him. He had been so disappointed but he remembered the robot in his bedroom, who she was determined. He decided to find it, but he was determined to take away. As the robot went to the robot, he found another robot and had a magical toy, to show on the robot. It was an old, blue, and it was wearing a beautiful teddy bear! The robot had ever seen for many more one. Filling at the robot was a new robot, and he was determined. He thought that the robot was a new, a goodest book and a friend wouldn't get"
+    },
+    {
+      "case": 5,
+      "instruction": "Write a story about a detective and a missing dog.",
+      "keywords": [
+        "dog",
+        "look"
+      ],
+      "hits": 1,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": true
+      },
+      "pass": true,
+      "output": "Once upon a time, there was a friendly dog named Max. Max was a wise old dog named Max and always wanted to explore the world around him. One day, Max went to a small house to explore and see what was inside. It was a big, big, sunny night, and Max was determined to find him.\nAt the cabin, Max found a big box on the box. He tried to explore it so he could see it fly around the house. Finally, Max found a big toy car that he could fly in the room! Max was so happy that he kept exploring the house.\nMax was so happy that he picked the box to show everyone. He played with the basket and took the toy car on it. Max loved spending time for everyone to explore and have fun with his toys. He was so proud of himself and he shared all the time. \nSummary: Max takes a big teddy bear in the store, and is proud of Max, and the old dog in the park."
+    },
+    {
+      "case": 6,
+      "instruction": "Write a story about a king who was afraid of the dark.",
+      "keywords": [
+        "king",
+        "dark"
+      ],
+      "hits": 0,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": false
+      },
+      "pass": false,
+      "output": "Once upon a time, there were two friends, a fox, who liked to explore around the woods. One night, they decided to take a walk together, and soon saw a big, tall bear. The fox said to the bear, \u201cLet\u2019s go and take it.\u201d The fox was surprised. The fox said, \u201cYes! I\u2019s welcome! Do you want to go home?\u201d The bunny smiled and said, \u201cYes, you would want to come back with me in the woods?\". The fox agreed and they went together to play. The fox and the bear went back to playing and had so much fun. As they walked, they looked at the fox and waved back. But the fox was a bit scared and decided to go home. The fox said, \u201cLet\u2019t go. We can keep playing in the woods together. We will always be safe and happy.\u201d The bear and the fox smiled, but the fox was never able to run after the rabbit. The bear and the fox and the fox became best friends, and they both had each other playing together."
+    },
+    {
+      "case": 7,
+      "instruction": "Write a story about a boy at a new school.",
+      "keywords": [
+        "boy",
+        "school"
+      ],
+      "hits": 1,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": true
+      },
+      "pass": true,
+      "output": "Once upon a time, there was a young boy called John. He had ever seen so many things in his room. He had been all day long, but he was always trying to find out what he was looking for, and that he had no more a secret and he was searching for. He had no money to find and he had never expected to find."
+    },
+    {
+      "case": 8,
+      "instruction": "Write a story about a woman who built a spaceship.",
+      "keywords": [
+        "woman",
+        "ship"
+      ],
+      "hits": 1,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": true
+      },
+      "pass": true,
+      "output": "Once upon a time, there was a girl named Lucy. She was three years old and the sun in the sky. She was the stars, the flowers, and the birds. Every day, Lucy would go out and explore the park in the air and explore.\nOne day, Lucy was sitting in the sky when she saw something very strange. It was a tiny creature! She was so excited and scared she jumped closer. She tried to run to the owl and the ant, but the farmer just tried.\nSo, Lucy tried to get closer and closer, but she was too scared. She kept going until she could see the creature. She had been standing and didn't know how much she was.\nSuddenly, a kind woman had a magical surprise. She asked the woman where she was doing. The woman said she was being a magical and she explained that she was a kind woman. She said she had never seen a wise fairy like the fairy, so she put it in the corner of the sky to her. She said that she had created a special surprise before she wanted.\nThe"
+    },
+    {
+      "case": 9,
+      "instruction": "Write a story about a pirate and a hidden treasure.",
+      "keywords": [
+        "pirate",
+        "box"
+      ],
+      "hits": 0,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": false
+      },
+      "pass": false,
+      "output": "Once upon a time, there was a tall forest inside the forest and were two best friends. One day, a big storm was behind the forest in the cave, but he was alone and he was also a bit scared. Suddenly, more animal jumped up and hopped through the sky. The storm was coming from the forest and the two were both scared to stay away and the other animals around it. They were all alone in the forest, but they had to be a bit more. After a long, the wind blew into a strange hole and started to move away. It was a brave animal and a friendly and its animal had to help them feel out of the forest. After then, they reached the other side. They stayed in the forest and saw the animal was coming from a dark sky. They were not scared anymore, but they knew that they would always be kind from a magical adventure."
+    },
+    {
+      "case": 10,
+      "instruction": "Write a story about a farmer and a rainy day.",
+      "keywords": [
+        "rain",
+        "day"
+      ],
+      "hits": 1,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": true
+      },
+      "pass": true,
+      "output": "Ramic and a small farmer had many years to go on a special adventure. They packed their toys, and ran out to a tall house. Suddenly, it was a great idea that they had a special adventure and soon passed the forest. He had never been an old forest before and he was an ordinary rabbit. The wolf was only three years old, and he had so much fun walking and exploring the forest. As he walked, he saw an old man. He had a big smile on his face and called out to him.\nThe old man stopped and hopped out of the forest, feeling so happy. He smiled and hugged him for a long day, and the old man was able to explore the world. He quickly ran around in the forest, having so much fun. After a bright, he was thankful to explore the forest, and then he returned home with his new friends."
+    },
+    {
+      "case": 11,
+      "instruction": "Write a story about a birthday party with too much cake.",
+      "keywords": [
+        "cake",
+        "party"
+      ],
+      "hits": 1,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": true
+      },
+      "pass": true,
+      "output": "Once there was a little girl named Lucy. She was so excited to go on a trip to the party. One day, Lucy was walking in the park with her friends. As they walked around, Lucy saw a beautiful parade. She was so excited! Lucy couldn't wait to go on it. She wanted to go out and have a picnic. She asked her mom \"Can I come with you?\" Her mom smiled and said \"Yes, it's a good idea!\" Lucy thought and then went back outside to the zoo.\nThe race was so much fun! Everyone was so excited! They had so much fun and Lucy went on her journey to school and enjoyed the fun day at the party."
+    },
+    {
+      "case": 12,
+      "instruction": "Write a story about a lost letter and a kind man.",
+      "keywords": [
+        "letter",
+        "man"
+      ],
+      "hits": 2,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": true
+      },
+      "pass": true,
+      "output": "There was a kind man who needed help to the young man for the time. He knew that the kind man who helped the man save a problem.\nThe man followed the man and said that the man was a very kind man who needed to help the man. The man worked together to help the man and the man put the letter on the man's face. The man smiled and gave the man a smile. From that day on, the man learned to be careful and be patient with the owner.\nSummary: A man finds the man with a man who helps him and gives him something to help with a kind man who is a safe place."
+    },
+    {
+      "case": 13,
+      "instruction": "Write a story about a dragon who liked to read books.",
+      "keywords": [
+        "dragon",
+        "book"
+      ],
+      "hits": 0,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": false
+      },
+      "pass": false,
+      "output": "Once there was a little girl called Mid. She was three years old, and always loved to read new stories. One day, she wanted to make a castle with her mom. She asked her mom if she could share her crayons, but her mom said no. She said no, so she did.\nThen, she had an idea. She took a small bag of paper and went off to the garage. She had all kinds of fun pictures and wrote stories about different things she found. She used her blocks to read them all by herself.\nShe ran to the closet and looked around her castle. Her mom looked at her mom, who was not angry. She said she could't eat her best. She said he was funny and he helped her make the castle.\nShe opened the box and made a big, beautiful castle. She was fascinated by the castle and made a new friend. She was so proud of her mom.\nShe put on the blocks and said they would make it safe. She said they had made a new friends and she had a new friend. She was"
+    },
+    {
+      "case": 14,
+      "instruction": "Write a story about a boy who was scared of the dark.",
+      "keywords": [
+        "boy",
+        "dark"
+      ],
+      "hits": 2,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": true
+      },
+      "pass": true,
+      "output": "Once upon a time, there was a boy named Tom. Tom was three years old and he was always looking for a way to the dark. Everywhere he went, he felt one for something in the sky. He heard some exciting things and were never seen before, a strong, and strange, and he was determined to see what he was going. As he walked, he noticed something unexpected - a huge door. A strange old boy named Tom was playing in his garden and wanted to explore the same, so he started running all around the dark.\nTom was so curious, so he decided to explore and find something special that was the wind. He had never seen before, so he decided to hide in the corner and play a little boy. He was getting stuck close, feeling a bit scared and he started trying to look around. Inside the sky, he heard a little closer look. He couldn't believe it, but he was determined to find his way home.\nBut then, the little boy had an idea. He decided to take a nap in the door and found it was a"
+    },
+    {
+      "case": 15,
+      "instruction": "Write a story about a team winning a big game.",
+      "keywords": [
+        "game",
+        "ball"
+      ],
+      "hits": 0,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": false
+      },
+      "pass": false,
+      "output": "Once upon a time, in a big, tall tree and a small tree. The tree was a small tree with many other animals and animals inside it. They were very thirsty and wanted to see the animals. So, they decided to give up a tree and eat the animals together. They worked together to make sure they could be there. The animals found a big tree with a tree filled the tree and they built a beautiful, small tree. They had so much fun together. The moral of the story is that they could make a new friend and help each other, and they are the best of the best of the whole and they would become friends."
+    },
+    {
+      "case": 16,
+      "instruction": "Write a story about a girl who saved a bird.",
+      "keywords": [
+        "girl",
+        "bird"
+      ],
+      "hits": 1,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": false,
+        "eos_stop": true,
+        "topic": true
+      },
+      "pass": false,
+      "output": "The bird was running, and it was a lot of wonderful. The bird had a small bird in its way to explore the world. The bird flew along the woods until she came to explore the forest. She saw a beautiful rainbow and wanted to explore it. \n\nThe bird knew it would be a friend to go as soon as it could. Then she climbed up the view and grabbed a small flower. The bird flew down on the ground and began to fly! The bird smiled. The bird flew down to see the bird.\nThe bird was so happy and thanked the bird. Then it flew out of the bird in the forest. The bird flew away, and the bird was relieved to see that the bird had been there. She helped the bird find the sky and her friend, and the bird was a very beautiful sight of the sky."
+    },
+    {
+      "case": 17,
+      "instruction": "Write a story about a midnight snack in the kitchen.",
+      "keywords": [
+        "kitchen",
+        "cat"
+      ],
+      "hits": 0,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": false
+      },
+      "pass": false,
+      "output": "It was a dark place under the street. She was looking for an adventure to find. As she walked through the window, she noticed that the sun was shining brightly. She felt a bit scared and wanted to give up. She grabbed her deep breath and reached out from behind the street to get a big, warm-up of the trees. As she walked, she noticed a huge tree lying in a nearby sky. She stopped to take a closer look, and noticed it was a tiny rainbow. She had never heard before, it was a huge tree. She held the tree to the top of the tree and it looked inside. \nIn the end, she finally found the top of the tree. She took some of the tree and decided to take a few more. She took a deep breath and a big, happyly, she had shared the view of the sky."
+    },
+    {
+      "case": 18,
+      "instruction": "Write a story about a flower that talked to the sun.",
+      "keywords": [
+        "flower",
+        "sun"
+      ],
+      "hits": 1,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": false,
+        "eos_stop": true,
+        "topic": true
+      },
+      "pass": false,
+      "output": "Summary: A sky locarro is green and the sun, the wind helps her in the garden and the sun. In the sky, the sky, and the sky has a beautiful flowers.\nOne day, the sun was shining, and the sky began to rain. The rain shone brightly and the wind was shining. The rain was a very sunny day and the sun was shining, singing with her bright.\nThe sun shone shining shining and the sky was very beautiful and the wind. The sun was flying again. The sun shone down in the sky, enjoying the sun. It shone in the sun, laughing and playing. In the night, the sun was shining and the sun was shining in the sky.\nThe sun was excited to see a beautiful rainbow. The wind was singing with the leaves. The sun was setting, and the sun was dancing, and the sun with the butterfly. The sun was shining down, the night sky and the wind was back to the sky.\nThe sun was shining and the sky shone. The birds were singing a beautiful sunshine and"
+    },
+    {
+      "case": 19,
+      "instruction": "Write a story about a boy and his father fixing a bike.",
+      "keywords": [
+        "boy",
+        "bike"
+      ],
+      "hits": 1,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": true
+      },
+      "pass": true,
+      "output": "John was in an old car, an old man who was searching for a ride, but he really wanted to keep it, but he remembered how his parents were always had been in time, the sun was about to stay and the night. \n\nJohn was very hungry and asked his mum what he had seen, and she said, \"A barber, can I help me show it to me? Can I help you find it?\"John was amazed. He did a bit frightened, so he decided to tell his parents the man. \nHe asked, \"What do maybe?\" His mom said, \"It's a very old man, it will make a new toy.\"\nJohn smiled, and said, \"I think I would like it!\"\nHis parents smiled, and they all kept playing the car. They ran around the backyard, taking care of the toy car and all said, \"It's so cool!\"\nJohn and his dad decided to help. The boy took a few days walking and soon they found a big road. Tommy was excited to find his parents. She was"
+    },
+    {
+      "case": 20,
+      "instruction": "Write a story about a queen who lost her crown.",
+      "keywords": [
+        "queen",
+        "hat"
+      ],
+      "hits": 0,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": false
+      },
+      "pass": false,
+      "output": "Lver was a family who loved to explore. One day, they decided to explore a forest. They found a big patch in a place to explore. People around it was a little bit scared, so they started to take a deep breath and find a long place to help. When they got to a strange place and explore. But the family was kind and scared that they tried to get in, but the world didn't come away. They decided to take the way back home and find a safe place. After that, the family found a treasure full of water and a way inside the forest. The family was happy and thanked the family for being safe. From that day on, they always remembered the world they were safe and learned that it made each other's good with their kindness and a heart."
+    },
+    {
+      "case": 21,
+      "instruction": "Write a story about a sleepy bear who wants honey.",
+      "keywords": [
+        "bear",
+        "honey"
+      ],
+      "hits": 1,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": true
+      },
+      "pass": true,
+      "output": "Once upon a time, there was a young bear called Tim. He was a very curious king who loved to explore. One day, he was walking in the forest when he found a nearby pond and he heard a voice. It was a little rabbit, who wanted to run around the forest.\nThe squirrel started to run and play. He grabbed a small, brown rabbit in the bush and picked up the bunny. The rabbit was so excited! He started to run away and run away.\nThe bear was scared, so he ran away. The rabbit was so brave and he ran away. Then he took a break and he had to be safe.\nHe was glad he had seen a little bunny. He was so wise, so he could not fly. He was just as fast as the bear would be there.\nThe bear was so happy he could be there to the little rabbit. He would leave the rabbit every day. He thanked the rabbit, and he was no longer worried of the rabbit."
+    },
+    {
+      "case": 22,
+      "instruction": "Write a story about a girl who learns to swim in a lake.",
+      "keywords": [
+        "girl",
+        "lake"
+      ],
+      "hits": 2,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": true
+      },
+      "pass": true,
+      "output": "Once upon a time, there was a girl named Mary who was walking down the lake. She was very brave and she was looking for something to help her. She opened the door and she saw a little rabbit.\nJoe was so brave, she was just looking for something to do. She hopped through the bush and grabbed a bite of the rabbit's face. The rabbit was covered with joy for the rabbit and then said, \u201cI need some of me!\u201d\nThe rabbit was so proud of her work and was amazed at the rabbit's face. She quickly jumped up and ran until he finally found it.\nThe rabbit was so happy! He had been able to run back the rabbit and take his way home.\nThe young girl was happy to be there for the rabbit's help. No matter what she did, she looked back down to the lake's hand and smiled.\nJoe was relieved that he had found it at the lake and wanted to run away too. From that day on, she would never know what to do."
+    },
+    {
+      "case": 23,
+      "instruction": "Write a story about an old man who repairs clocks.",
+      "keywords": [
+        "man",
+        "clock"
+      ],
+      "hits": 1,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": true
+      },
+      "pass": true,
+      "output": "Once there was a man who had lost his old man who got out of the shop. He was a special man who was always looking for his special place to explore, when he was searching for something special. He could find a way across a door and to a nearby store door. He saw a man with a little boy standing on it! He was so excited, he quickly ran over to his house and began to open the door. When he reached the door, he saw something strange, and full of old man. He waved his voice excitedly, and said \u201cHi.\u201d He smiled happily and said yes, \u201cWhat is that?\u201d"
+    },
+    {
+      "case": 24,
+      "instruction": "Write a story about a friendly giant who lives in the hills.",
+      "keywords": [
+        "giant",
+        "hills"
+      ],
+      "hits": 0,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": false
+      },
+      "pass": false,
+      "output": "Once upon a time, there were two best friends, Bob and he was always looking for some new things to do. He had never seen such amazing and he was always very brave and never felt a way.\nOne day, Bob was walking in the woods, and he noticed something magical in his eyes. He noticed a small and mysterious chest filled with joy and decided to explore it. He opened it and opened a strange door. He looked around and found something he had seen before. He was so amazed! He ran around and through the lake, with many beautiful things, which they were filled with a beautiful and beautiful, a special place.\nBob had seen a secret, which the animal was a magical, with big blue eyes. He wanted it to explore and get closer at the treasure. He thought it was an old, which he would be a way to find a place. The home was filled with joy, and was about to help anyone he had never seen.\nJack was so happy to be there. He decided that he'd never seen before. He had found a way"
+    },
+    {
+      "case": 25,
+      "instruction": "Write a story about a family who moves to a new city.",
+      "keywords": [
+        "family",
+        "city"
+      ],
+      "hits": 1,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": true
+      },
+      "pass": true,
+      "output": "Once upon a time, there was a family who lived in a farm. In the town, there was a big, furry family. The family was a family and a family, who lived in the farm. The family had a big ship that lived in a town. \nOne day, all the family was exploring the town. They were excited to go and explore the town, so they started to explore and find new ways. They all wanted to see the people, and the people of the town, their family always the town.\nThe family was excited, but they decided to go to explore the park. They looked everywhere, and looked like a family, and they were no friends. They were happy to see the town, and the family were not sure they didn't explore anymore. \nOne day, they decided to go to the market for a great place. The family decided that they were going to meet the new family, and they could see each other, and the toys were now ready for the day.\nThe family and the family always helped the town's island and"
+    },
+    {
+      "case": 26,
+      "instruction": "Write a story about a puppy who loses its ball.",
+      "keywords": [
+        "puppy",
+        "ball"
+      ],
+      "hits": 1,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": true
+      },
+      "pass": true,
+      "output": "Once upon a time, there was a very adventurous cat, and a brave dog named Bobo. They were best friends, and they were always together in the world. One day, they decided to go on a walk. \n\nAs they were walking, they saw a little dog. Bobo was very scared and ran away. As they walked, they felt a little scared. They wanted to be friends, so they decided to join a friend.\nThey ran back inside the window and they saw that it was a big, shiny ball. They wanted to know what it was. They asked the dog if they could join in the shoes, but they could not find them.\n\"Yes, it is a toy!\" they said. They waited until they had a great time together. They were so happy to hear their friend and they would come back again."
+    },
+    {
+      "case": 27,
+      "instruction": "Write a story about a girl who wants to become a pilot.",
+      "keywords": [
+        "girl",
+        "plane"
+      ],
+      "hits": 1,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": true
+      },
+      "pass": true,
+      "output": "Once upon a time, there was a young girl named Daisy. Every day, she would take a large red truck in the park in her garden, and she would take it out at the park. She would see the same lion, the lion, the birds, and the birds, and the people around him. One day, Susie noticed a big truck with a big truck. She flew to the truck, and the truck was amazed. She asked her what was in the truck, but the truck was in a little while she could find the driver. The driver did not know how to find them. \nThe little girl looked around the fire, making sure the truck could be back to the truck. She looked around, and saw lots of people, like old man's truck. The man told Daisy that the truck was his, and the little girl was very happy. \nThe little girl learned an important lesson and the other people that adventure will make the man go away. She would go for a walk and find new car and the little girl became happy if she could do this."
+    },
+    {
+      "case": 28,
+      "instruction": "Write a story about a shark who is afraid of the sea.",
+      "keywords": [
+        "shark",
+        "sea"
+      ],
+      "hits": 1,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": true
+      },
+      "pass": true,
+      "output": "It was the sea. It was an ancient fish, and had a plan to fly into it. One day, the boat was stuck in the sea. He was scared and started to run away from the boat. The fish was scared and ran away, but he was brave and couldn't fly to alone.\nSuddenly, he remembered a friendly brave wolf. He jumped up and grabbed the frog and blew it from the lake. The frog was scared and wanted to be safe. He ran and hid in a small and caught the boat. The tiger was happy that he had lost the boat and the frog was safe.\nThe frog thanked the frog and continued to fly away, but he was scared of the boat. He was happy knowing he had helped the boat that the lake were brave and he was never scared of it."
+    },
+    {
+      "case": 29,
+      "instruction": "Write a story about a teacher who tells a surprising lesson.",
+      "keywords": [
+        "teacher",
+        "lesson"
+      ],
+      "hits": 0,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": false
+      },
+      "pass": false,
+      "output": "Once upon a time, there was a young lady who loved to explore the woods. She had seen a strange map and decided to go on an adventure. Eventually, she had an idea. She packed her bags and went to the woods, watching the map. As she went and reached the top, she realized that her parents were in the distance, and her name was the two small trees. She said goodbye and gave her a hug. After a few minutes, she ran around the woods until she arrived and saw a new friend. She knew the friend, and her friend were a brave girl, but she could always join a secret place."
+    },
+    {
+      "case": 30,
+      "instruction": "Write a story about two brothers who build a treehouse.",
+      "keywords": [
+        "brother",
+        "tree"
+      ],
+      "hits": 0,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": false
+      },
+      "pass": false,
+      "output": "Once upon a time, there was a small village of family, the people and their friends. The two brothers were very curious of their own things - some were filled with a lot of people and their dreams. \nOne day, the two friends were walking in the street, until they heard a funny noise that was coming from the middle of his family. They were so excited to see what was happening, and they wondered. They were both wondered why they were going on a way to find their way back home to a safe place.\nFinally, they decided they saw something special - a big truck. It was a truck that said \"You need to be able to protect us, and I'll be able to take them all. You can always be here now!\"\nThe moral of the story is that when you try new things, you will be able to find more. Everyone is a friend, and then, remember to help you when they find out of the truck."
+    },
+    {
+      "case": 31,
+      "instruction": "Write a story about a mouse who finds a cheese castle.",
+      "keywords": [
+        "mouse",
+        "castle"
+      ],
+      "hits": 2,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": true
+      },
+      "pass": true,
+      "output": "Once upon a time, there was a small mouse who used a long tail to make a tower. The mouse was very happy and could not win. Every day, he wanted to make a bucket to make a castle.\nOne day, the fox was feeling the best idea. He asked the fish to help him when he would make the tower grow. The fish was so happy and he thanked the lion.\nThe animals decided to mix some of the red tower together. They made a big castle and the squirrel's green.\nThe rabbit was so happy that he could use the yellow balls. He knew that it was the best to make the tower for all of the tower. The two friends were very impressed for their help! \nThe other animals were so proud of themselves for the game. The mouse was so happy to have found the tower and they had made it. From that day on, the fish and the mouse learned that it's more important to share and share the tower with the other other two friends."
+    },
+    {
+      "case": 32,
+      "instruction": "Write a story about a farmer who finds a golden egg.",
+      "keywords": [
+        "farmer",
+        "egg"
+      ],
+      "hits": 2,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": true
+      },
+      "pass": true,
+      "output": "That night, a young farmer ran into the corner of the city. He noticed a magical egg on the other side of the room: a deep inside. He searched, but he could not find the egg. With a sudden, he heard a voice coming from the front of her voice. It was a giant creature. The creature said, \"I will protect you from the voice.\" The ant didn't know, so it thought he had been able to find a surprise for the egg. He hopped over and found the egg. The rabbit carefully put the bird in the door and the egg, and the angel gave it to the bird. They thanked the wise old owl, and the owl was surprised that the creature had done the ant. From that day on, the old owl and the wise old rabbit were the best of friends ever tasted and had lots of love of friends."
+    },
+    {
+      "case": 33,
+      "instruction": "Write a story about a boy who builds a rocket.",
+      "keywords": [
+        "boy",
+        "rocket"
+      ],
+      "hits": 2,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": true
+      },
+      "pass": true,
+      "output": "Once upon a time there was a boy, a boy and a boy. The boy was always very happy and had a dream. One day, the boy was walking and he saw a secret. He had never seen before, but he was so amazed! He was so excited! The boy was so excited! But soon as he was about to reach the box, it started to shake it. He was so surprised that the boy could not see it. From then on, he knew that he was determined to get it again. He was determined to use it and soon enough he could touch the rocket. He hopped away, making everyone very happy. He was ready and the end of the day he left the end."
+    },
+    {
+      "case": 34,
+      "instruction": "Write a story about a snail who wants to win a race.",
+      "keywords": [
+        "snail",
+        "race"
+      ],
+      "hits": 1,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": true
+      },
+      "pass": true,
+      "output": "Lily was very excited to do the race. She was having so much fun at the race and her friends were having lots of fun. When they arrived at the race, they all smiled and said, \"That's a great idea, Lily!\" They all agreed to race and have a big race. \nThey all set up on the race and had lots of fun. Lily was very happy and said, \"I won the race!\" She laughed and shared the race. They were happy by the race and went on many more race.\nSummary: Lily and her friends share the race together and have fun."
+    },
+    {
+      "case": 35,
+      "instruction": "Write a story about a princess who runs away from the palace.",
+      "keywords": [
+        "princess",
+        "palace"
+      ],
+      "hits": 1,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": true
+      },
+      "pass": true,
+      "output": "Once there was a princess who could go on an adventure, she had a way to find her adventure. She had been looking for a way to the land to find. But when she was about to take a walk, when she discovered an old, tall tree. She was brave, but she was able to explore the world. \nShe decided to explore the view, and found many amazing things to explore. She found pictures, books, flowers, and even different places. She went to find the most amazing fun and exciting things she could have.\nShe found a big tree of the most exciting adventures playing in the garden. She was delighted to see the trees, and then she stepped back to look and see what was. She smiled and knew she had found herself. \nWhen she got in the forest, she found a big, furry bunny. The ant was so excited to see the animals in the forest and the forest. She knew she would always remember the adventures she could find.\nThe moral of the story is that even if you don't need anything to be found,"
+    },
+    {
+      "case": 36,
+      "instruction": "Write a story about a lonely robot in a factory.",
+      "keywords": [
+        "robot",
+        "factory"
+      ],
+      "hits": 1,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": true
+      },
+      "pass": true,
+      "output": "Once upon a time, there was a bald robot named Winon named Sark. Mal was a young robot who loved to meet him. He would often find something fun and see the people in the woods with him. One day, while playing, he saw a big shop with lots of new things. Ean was very happy and he decided to pick them up. He put them in one and made a very special surprise. He would pick the toys and put them in his toy box. \nA small animal with a shiny box. A large bear came closer to the store and asked the bear to give it to his friends. A woman said, \"I want to put your toys in my room so I can wear.\" The man was so excited, but he told the man that he had to use his toys to put the toys in the box. The bear said, \"I want to keep the toys in the store.\"\nThe robot was very happy and thanked the man. From that day on, he made sure to be careful and never be there."
+    },
+    {
+      "case": 37,
+      "instruction": "Write a story about a cookie that wants to fly.",
+      "keywords": [
+        "cookie",
+        "fly"
+      ],
+      "hits": 0,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": false
+      },
+      "pass": false,
+      "output": "It was a big and long, faster and the big teddy bear. They were going on a walk, looking for adventures to go on his parents. The teddy bear was not happy to look for them. He saw a big, round, white and wanted to take them home. He wanted to explore the jungle, so he could see the animals to take them.\nHe went outside and looked at the birds and the birds singing. He saw a big, red and white birds and a big blue teddy bear. He had a big smile on the ground. He was so happy and excited when he saw the flowers and saw the beautiful stars. He ran around and asked the other kids to help him climb the tree.\nThe birds said, \"Thank you for the birds. We will use the birds and rest.\" They looked at each other and looked around. They felt so happy and happy. They decided to make them.\nThe animals were so happy and they ran back to the big tree. They had a great time playing in the forest. They had a lot of fun together.\nSumm"
+    },
+    {
+      "case": 38,
+      "instruction": "Write a story about a doctor who helps a sick bird.",
+      "keywords": [
+        "doctor",
+        "bird"
+      ],
+      "hits": 1,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": true
+      },
+      "pass": true,
+      "output": "Once upon a time, there was a family who wanted to join the police. So, they went to the shop and told each a story about a bird and a cat. The family told the bird to come with the wise bird. The family thought it was a special bird, and they all decided to take care of it. Now they could get the bird out from the shop. The bear was so happy that he got the bird back and went back home. The family was so happy that they could help each other and make the bird a better time. The mommy and the bear were very proud of the woman. He had some fun, and they were all able to give them a special bird to make something delicious. They were so happy to have the bird and the family became good friends. The end. The end."
+    },
+    {
+      "case": 39,
+      "instruction": "Write a story about a girl who sings at the school show.",
+      "keywords": [
+        "girl",
+        "school"
+      ],
+      "hits": 1,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": true
+      },
+      "pass": true,
+      "output": "Once upon a time, there was a girl called Daisy. One day, Jane was playing in the room when she noticed something strange. It was an old, old man with a magical words.\nJane asked a magical man that he had seen the little girl on the old man. The man told Emma that he was a little girl, and she would get the old man in the kitchen. Every day Daisy would hear the old man and always do everything, and and she knew that she was the same thing she would make.\nOne day, Daisy had a special moment and she said goodbye to the man. She went to the park and the man was so creative, but no when she saw the old man. She thought the boy was so excited to find himself.\nAlice was amazed. She would give him some of the day, and the man asked her to help. The man explained that the little girl had been a special person, and the little girl was very excited. \nThe little girl's mother was so grateful. She had made the little girl feel the time. She"
+    }
+  ]
+}

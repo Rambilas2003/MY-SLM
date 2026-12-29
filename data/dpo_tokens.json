@@ -1,0 +1,51 @@
+{
+  "seq_len": 256,
+  "tokenizer": "tokenizer_real.json",
+  "bos_id": 1,
+  "eos_id": 2,
+  "pad_id": 0,
+  "vocab_size": 8192,
+  "pair_rule": "chosen satisfies all Words; rejected contains none of them; identical prompt",
+  "train": {
+    "pairs": 20000,
+    "chosen": {
+      "examples": 20000,
+      "seq_len": 256,
+      "prompt_tokens": 1564231,
+      "response_tokens": 3028298,
+      "skipped_long_prompts": 0,
+      "token_bytes": 10240000,
+      "label_bytes": 10240000
+    },
+    "rejected": {
+      "examples": 20000,
+      "seq_len": 256,
+      "prompt_tokens": 1564231,
+      "response_tokens": 2969699,
+      "skipped_long_prompts": 0,
+      "token_bytes": 10240000,
+      "label_bytes": 10240000
+    }
+  },
+  "valid": {
+    "pairs": 2000,
+    "chosen": {
+      "examples": 2000,
+      "seq_len": 256,
+      "prompt_tokens": 156352,
+      "response_tokens": 298881,
+      "skipped_long_prompts": 0,
+      "token_bytes": 1024000,
+      "label_bytes": 1024000
+    },
+    "rejected": {
+      "examples": 2000,
+      "seq_len": 256,
+      "prompt_tokens": 156352,
+      "response_tokens": 293582,
+      "skipped_long_prompts": 0,
+      "token_bytes": 1024000,
+      "label_bytes": 1024000
+    }
+  }
+}

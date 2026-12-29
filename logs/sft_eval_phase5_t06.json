@@ -1,0 +1,328 @@
+{
+  "checkpoint": "checkpoints/sft.pt",
+  "step": 2198,
+  "val_loss": 2.48665788769722,
+  "summary": {
+    "nonempty": 24,
+    "no_echo": 24,
+    "no_repetition": 17,
+    "eos_stop": 22,
+    "words": 1
+  },
+  "overall": 0,
+  "total": 24,
+  "cases": [
+    {
+      "case": 1,
+      "instruction": "Write a short story about a dog who finds a bone.",
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": false,
+        "eos_stop": true,
+        "words": true
+      },
+      "pass": false,
+      "output": "Lily and Max went to the park. They saw a big dog named Max. Max was brown and had a big tail. Lily and Max were scared. They ran to the park.\n\"Hi Max, look! What is your name?\" Lily asked.\n\"I am Max. I am a dog. He is a dog. He is a name. Do you want to play with me?\" Max said.\n\"Yes, Max. Do you like to play with me?\" Lily said.\nThey went to the park. They saw a big dog named Max. He had a tail. Max had a name. He was a cat.\n\"Thank you, Max. What are you like?\" Lily asked.\n\"Yes, thank you. I love my bone. Can you?\" Max said.\n\"Yes, please, you, you can. I like it. But you have to be nice to you,\" Lily said.\nMax and Lily went to the park"
+    },
+    {
+      "case": 2,
+      "instruction": "Write a story about a girl who plants a seed.",
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": false,
+        "eos_stop": true,
+        "words": false
+      },
+      "pass": false,
+      "output": "One day, an old bird saw a big tree in the sky. The bird wanted to fly up and play with the bird. The bird flew down to the tree and said, \"Hi, bird! I want to be your friend.\" So, the bird and the bird played with the bird and flew high. The bird could fly up high together.\nAs the bird was walking, the bird saw a big tree. The bird said, \"Thank you, bird. I am a magic bird.\" The bird said, \"I will help you.\" The bird was happy and said, \"I will help you!\" And they all flew together in the sky.\nSummary: A bird is a bird, and a bird to fly high. The bird and a bird eat it."
+    },
+    {
+      "case": 3,
+      "instruction": "Tell me a story about a boy lost in the woods.",
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "words": false
+      },
+      "pass": false,
+      "output": "Once upon a time there was a small house in a dark forest. In the forest, there was a little girl. She was very curious because she was looking for something to do.\nOne day, she decided to explore the world around her. She looked around and saw a big, scary man. He was so scared that he didn't know how to take home.\nThe girl decided to take the man out and asked him to help. The man smiled and said, \"I'm here to help you, I will help you find your home.\"\nThe girl was very happy. She hugged the man and thanked him. She was no longer sad and she was able to help.\nThe moral of the story is that when you are bad things just as important.\nSummary: A girl is scared of a wise old man who is scared of help of being kind and be patient."
+    },
+    {
+      "case": 4,
+      "instruction": "Write a story about a cat on a rainy day.",
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "words": false
+      },
+      "pass": false,
+      "output": "As they were walking, they saw a big cat coming from the rain. The cat was scared, but then she remembered her mommy and daddy. They walked closer and saw that the cat was stuck in the rain.\nAs they looked, they saw a cat flying in a tree. The cat was scared and went back home. Tim and his friends were sad, but they also learned that it's important to be quiet and not be kind to the rain. And they all played together and had lots of fun.\nSummary: Tim and his friends play in the rain in the rain, but they find a safe place to be safe."
+    },
+    {
+      "case": 5,
+      "instruction": "Write a short story about two friends sharing lunch.",
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "words": false
+      },
+      "pass": false,
+      "output": "Once upon a time, there was a little boy who was very excited. He wanted to go to a party.\nOne day, he was playing outside in the garden when he heard a noise. He looked around and saw a big, scary monster. He was scared of the monster, but he was too scared.\nThe little boy was so scared that he started to cry. He asked the monster, \"What happened?\"\nThe monster was scared and he said, \"Don't worry, I'll help you.\"\nThe little boy was sad and he ran away. He ran away and he was safe.\nThe little boy was so happy to see the monster. He said, \"You are very kind and I will come back to bed now.\"\nSummary: A little boy helps a little boy named Tom, tells him how to be safe and that he can still be able to protect his little brother."
+    },
+    {
+      "case": 6,
+      "instruction": "Write a story about a bird learning to fly.",
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "words": false
+      },
+      "pass": false,
+      "output": "One day, a little bird came to the sky. The bird saw the bird and said, \"Hello, little bird. I am so happy to see you.\" The bird looked at the bird and said, \"I am happy to help you and help me find your friend.\" The bird was happy and said, \"Thank you, little bird.\"\nThe bird and the bird became friends and played together in the garden. They played together and had lots of fun. The bird was grateful to have more friends.\nSummary: A little bird and a bird played together in the sky, and they become friends."
+    },
+    {
+      "case": 7,
+      "instruction": "Write a story about a little robot saying hello.",
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "words": false
+      },
+      "pass": false,
+      "output": "Once upon a time there was a boy called Tom. Tom was three years old and he liked to look at the sun. One day, he saw a big, red missile in the sky. He wanted to see it up far away.\nTom asked a little boy, \"What's wrong?\" The boy replied, \"It's a big truck! It's my car.\" Tom did not like it. He thought it was very special and he liked it very much.\nSo, Tom decided to go for a walk in the park. He asked the boy, \"Can I play with the car?\" The boy said, \"Yes, let's play!\" Tom agreed, and they were both very happy. They played together every day and had a lot of fun.\nSummary: Tom and the boy see a boy playing tag on the grass, but then one day they find a new toy."
+    },
+    {
+      "case": 8,
+      "instruction": "Write a story about a snowman who comes alive.",
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "words": false
+      },
+      "pass": false,
+      "output": "Once upon a time there was a little girl named Lily. She loved to play outside in the grass. One day, she noticed a big red ball in the grass. She picked it up and ran up to it. She picked it up and put it on her hands. She was very happy.\nBut then, her big dog came running towards her. He was scared and ran away. Lily was sad that she ran away. She didn't want to hurt him.\nThe new dog tried to get her away, but Lily was too fast. She started to cry and asked, \"What are you doing?\"\nLily said, \"I'm sorry, no, but it's not nice to say anything. It will be dangerous soon.\"\nThe dog kept the swing, and Lily was happy that she had a fun adventure.\nSummary: Lily finds a ball that she helps her and finds a ball, but a dog makes it better."
+    },
+    {
+      "case": 9,
+      "instruction": "Write a story about a magic key and a small door.",
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "words": false
+      },
+      "pass": false,
+      "output": "Once upon a time there was a little girl called Jane. She was very brave.\nOne day she went to the woods when she saw a shiny key. It was a small key in the park. Jane was so excited and asked her mom, \"What are you doing with the key?\"\nHer mom smiled and said, \"I am looking for a key. It's so special to find something special.\" Jane was so excited. \nWhen she got to the key, she saw it was a strange door full of things. She quickly ran to it and started to pick the key. Suddenly, she heard a voice. It was a strange noise.\nJane and her mom were amazed from the door. They saw a magical door and it was a big box. It was a shiny thing! Jane was scared of the key and she had never seen it before. \n\"I'm going to show you, Mommy!\" said the door back. Jane said, \"That was"
+    },
+    {
+      "case": 10,
+      "instruction": "Write a story about a picnic in the garden.",
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "words": false
+      },
+      "pass": false,
+      "output": "One day, a little girl named Sarah came to the garden and came to play. She saw the big garden and wanted to play on the garden. She took out her hand and said, \"Wow, look! I found a big tree!\"\nThe bird was surprised and said, \"Hello, Sarah! Can you help me find the bird?\" Sarah said, \"Yes, let's play together!\"\nSo, they went to the garden and found the bird. They were so happy to see the bird and the bird said, \"Thank you for being so kind!\" They both played together and had lots of fun.\nSummary: Sarah goes to the house and saw a bird with her friend and they both play together."
+    },
+    {
+      "case": 11,
+      "instruction": "Write a story about a fish who wants to explore.",
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "words": false
+      },
+      "pass": false,
+      "output": "Once upon a time there was an idea. It was a beautiful sea. It was so big and beautiful. It was so tall that everything was very special.\nOne day, the fish decided to go on a walk. The fish was so excited that it could be the most amazing fish.\n\"Let's go to the lake!\" said the fish, feeling very excited. The fish was so excited.\nHe ran around and around and around until the fish was ready. He looked up and saw the fish.\n\"Wow!\" said the fish.\nThe fish smiled and ran outside. The fish was so proud of the fun.\nThe fish was so proud of the fish!\nThe fish and the fish became best friends. They all had a great time together."
+    },
+    {
+      "case": 12,
+      "instruction": "Write a story about a birthday surprise.",
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "words": false
+      },
+      "pass": false,
+      "output": "Once upon a time, there was a little girl named Lucy. She had a big, beautiful cake. She loved to eat and eat it. \nOne day, Lucy went outside to play. She saw a big cake. \"What is this?\" she asked. \n\"I don't know,\" said Lucy. \"What do you want?\"\nSo, Lucy went to the party and started to eat. They both had so much fun! \nWhen they arrived, Lucy and her mom went in the party. It was so much fun! They laughed and laughed together.\nWhen they arrived at the party, it was time to go home. Lucy and her mom were so happy. They laughed and smiled as they played together.\nSummary: Lucy finds a special cake and has a toy cake to eat."
+    },
+    {
+      "case": 13,
+      "instruction": "Write a short story about a helpful ant.",
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "words": false
+      },
+      "pass": false,
+      "output": "One day, a little bird saw the bird. The bird wanted to help the bird, but the bird was too small. The bird was very big and strong. The bird was happy and said, \"Thank you, bird!\" The bird and the bird became friends. They played together in the park, and the bird was happy.\nSummary: A bird's friend, a bird, a bird, helps him find a safe place to be safe."
+    },
+    {
+      "case": 14,
+      "instruction": "Write a story about a train going to the sea.",
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "words": false
+      },
+      "pass": false,
+      "output": "Once upon a time, there was a boat. The boat was very excited. It had a big boat with lots of flowers. \nOne day, the boat asked the boat to go. The boat said, \"I want to go!\" The boat said, \"Yes, let's go!\" So the boat said, \"OK! Let's go!\"\nSo they went to the lake. They had a fun day. But after they got to the boat, the boat was very big and strong. \nThe boat was so happy and the car and said, \"Thank you, little boat!\" \nThe boat was so happy to see the boat and they went on a big boat. They had lots of fun playing together.\nSummary: A boat and the boat, a boat, a boat, a big boat, and a boat, put on a closer to the boat. It looks like it made a boat go."
+    },
+    {
+      "case": 15,
+      "instruction": "Write a story about a girl and her telescope.",
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "words": false
+      },
+      "pass": false,
+      "output": "Once upon a time there was a girl who wanted to go to the world. She saw a big, green bird and the bird. The bird was very happy and didn't know what to do.\nOne day, the girl decided to go on an adventure. She ran outside and went outside to explore. As she got there she saw a big, blue bird. The bird was so happy to see the bird and the bird flew away.\nThe girl was so happy and thanked the bird. She felt so happy and thanked the bird for her help. The bird thanked her for the bird and she became friends.\nSummary: A little girl is a bird and finds a butterfly. She finds a bird's nest, and finds a bird in the sky, but it makes her happy."
+    },
+    {
+      "case": 16,
+      "instruction": "Write a story about a lost teddy bear.",
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": false,
+        "eos_stop": false,
+        "words": false
+      },
+      "pass": false,
+      "output": "One day, a little boy named Tim went to play with his teddy bear. He liked to play with his teddy bear. His teddy bear was very old and had a big smile on his face. Tim was very happy.\nWhile his teddy bear was feeling sad, he saw his teddy bear. He looked at the teddy bear and said, \"Look, Tim! I found a teddy bear!\" Tim was so happy to see the teddy bear. He ran to the bear and said, \"Look mommy, Tim! Can I play with you?\"\nTim said, \"Of course! I like your teddy bear, but my teddy bear is very old. He can play with my teddy bear. He can play with him and the teddy bear. He is very happy too.\"\nTim felt better. He learned that sharing is important than to play with his teddy bear. They played together every day. The moral of the story is that it is important to share with toys and make friends."
+    },
+    {
+      "case": 17,
+      "instruction": "Write a short story about a baker in the morning.",
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "words": false
+      },
+      "pass": false,
+      "output": "Once upon a time there was a little girl called Daisy. She wanted to go for a walk in the kitchen. She looked around and saw a beautiful bowl of water. It was a little cake that she could see. She asked her mom if she could go.\nHer mom said yes, so Daisy started to play with the water. She said \"I am ready, but I will be careful.\"\nSo Daisy and her mom went to the kitchen to the kitchen. They were all ready to see the big cake. When Daisy was done, she ran back to the kitchen. She was so happy.\nAfter they finished their walk, Lucy was tired. She smiled and said goodbye. She was ready to go home.\nSummary: Jane and her mom go to the kitchen to bed and watch a new cake."
+    },
+    {
+      "case": 18,
+      "instruction": "Write a story about a frog at the pond.",
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": false,
+        "eos_stop": true,
+        "words": false
+      },
+      "pass": false,
+      "output": "One day, a little bird came to the pond. The bird was scared. The bird wanted to catch the bird. The bird flew away, but the bird was too big. The bird was still sad.\nThe bird had an idea. The bird said, \"I can help you. I will help you. I will help you.\" The bird was happy. The bird was not scared anymore. The bird knew it was a special bird. The bird said, \"Thank you, bird. You are a friendly bird. I love you.\" The bird was happy.\nSummary: A bird helps a bird and they become best friends."
+    },
+    {
+      "case": 19,
+      "instruction": "Write a story about a kite in the wind.",
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "words": false
+      },
+      "pass": false,
+      "output": "One day, a little girl named Lily went to the park with her mommy. She saw a big kite and wanted to eat it. But the kite was too big and it was too high for her. Lily was sad, but she remembered the kite's mommy.\nSuddenly, the kite started to get bigger and bigger and higher. Lily was so happy that she started to feel better. But then, her mommy came to help her up the kite. They became good friends and played together every day.\nSummary: Lily wants to eat the kite, but she wants to be a bird, but her mommy says it is too high for her to go home. They go to the park and get the kite back, but Lily feels sad and sad."
+    },
+    {
+      "case": 20,
+      "instruction": "Write a story about a library at night.",
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": false,
+        "eos_stop": false,
+        "words": false
+      },
+      "pass": false,
+      "output": "Once upon a time there was a little girl named Sarah. She loved to play and play outside. Every day she would go to the park with her friends.\nOne day, Sarah decided to go for a walk in the park. She wanted to go for a ride, so she ran over the street. Suddenly, she heard a loud noise. She looked up and saw a big, white light.\nSarah was scared, but she was scared. Suddenly, she heard a loud noise coming from the park. She was scared.\nThe next day, Sarah went up to the park. She saw a little bit scared but she was too scared. She quickly ran back to the park and said hello to the park.\nThe sun went over and the park was now there. Sarah was happy that she was able to go back home. From that day on, Sarah made sure to come back to the park and have fun.\nSummary: Sarah's friend Sarah takes a pet and"
+    },
+    {
+      "case": 21,
+      "instruction": "Write a story about a family trip to the beach.",
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": false,
+        "eos_stop": true,
+        "words": false
+      },
+      "pass": false,
+      "output": "Once upon a time, there was a family of people in the sand. They were very excited to get to the beach. The family had a big boat that was very special. They went on an adventure and had lots of fun.\nThe family was very excited. They wanted to win a big beach. But they did not know how to take a boat. They decided to go and look for food.\nThey ran and drove until they arrived at the beach. The family was so excited and had a fun time. They had so much fun!\nWhen the family arrived, they saw all the beach. They saw a big sand and the sand. It was so big and the family had lots of fun! They were so happy.\nThey ran to the beach, the family and the family went to the beach. They had a fun day at the beach and the beach. The end."
+    },
+    {
+      "case": 22,
+      "instruction": "Write a story about a shy dragon.",
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "words": false
+      },
+      "pass": false,
+      "output": "Once upon a time, there was a little girl named Le. She was very sad and didn't know what to do. She asked her mom for help, but she said no. \nOne day, she wanted to be friends. She decided to go to the park with her friends.\nBut when they walked, they saw a big, scary dragon. The dragon said, \"Hello, I am a big dragon.\"\n\"What did you do?\"\nA voice said, \"I'm being a friend. I am a mouse. I was friendly. I am a friend and I like the dragon. I am the dragon and I am a friend.\"\nThe dragon smiled and said, \"I am a dragon. Do you want to be a friend?\"\nThe dragon replied, \"Yes, you can help you. I will love you.\"\nThe dragon smiled and said, \"I will like"
+    },
+    {
+      "case": 23,
+      "instruction": "Write a story about a flower growing in a pot.",
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": false,
+        "eos_stop": true,
+        "words": false
+      },
+      "pass": false,
+      "output": "Once upon a time, there was a butterfly who wanted to eat. It was so big and bright. It flew around the garden and the flower was very happy.\nThe bug was so happy. It had a big bowl of water. It was so excited! She wanted to eat the water.\nThe bug ran to the garden and tried to find out what was inside. It had a big bucket of water and a big bowl. The bug was so happy!\nThe bug jumped out of the bowl and started to eat it. It felt so proud of how it had come out.\nThe bug was so happy. It had made a big tower. It was so yummy!\nThe bug was so happy! It thanked the flower. It was so happy that it had helped its friends."
+    },
+    {
+      "case": 24,
+      "instruction": "Write a story about a midnight snack.",
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "words": false
+      },
+      "pass": false,
+      "output": "Once there was a boy called Jack. He was three years old and he wanted to do something special. He asked her mother, \"Can I have something special?\"\nHer mother smiled and said, \"Sure, you can have a new friend!\"\nJack was so excited. He opened the kitchen and found a big box. He was so excited! He quickly picked it up and showed it to his mum. \nHis mum said, \"Let's use the big bowl and you can put it in the oven.\"\nJack was so excited. He ran to the kitchen and started to pick the cake. He put the pot on the shelf and put it in the oven. \nThe girl was so happy and gave him a big hug. She was so happy that he gave him the little girl a big hug.\nThe little boy was very proud of his new friend. He was"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+Machine learning is a field of artificial intelligence that uses data to learn patterns.
+A language model predicts the next token from the previous tokens in a sequence.
+A transformer uses attention to understand relationships between tokens.
+Supervised learning trains a model using examples and target outputs.
+Reinforcement learning improves a policy by using feedback expressed as rewards.
+Neural networks use layers of numerical transformations to learn representations.
+A training loop computes a loss, calculates gradients, and updates parameters.
+Validation data helps determine whether the model generalizes beyond training samples.
+The library contains books and students read them to learn new ideas.
+The university laboratory contains computers and scientific equipment.
+Data quality is important when developing a reliable language model.
+The quick brown fox jumps over the lazy dog.
+Artificial intelligence models are built through careful experiments.
+A small model is useful for learning about deep learning fundamentals.
+A token can represent a character, a word, or a fragment of a word.
+Training from random initialization requires many optimization steps.
+This document is an educational sample, not a full language modeling dataset.

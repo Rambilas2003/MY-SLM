@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StoryRAM Chat</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="app">
+
+  <aside class="sidebar" id="sidebar">
+    <div class="side-head">
+      <span class="logo">StoryRAM</span>
+      <button class="icon-btn" id="closeSidebar" title="Close sidebar">✕</button>
+    </div>
+    <button class="new-chat" id="newChat">＋ New chat</button>
+    <div class="history" id="history"></div>
+    <div class="side-foot">
+      <div class="user-chip" id="userChip" style="display:none">
+        <img id="userPic" alt="">
+        <div class="user-meta">
+          <span id="userName" class="user-name"></span>
+          <button id="logoutBtn" class="logout-btn">Log out</button>
+        </div>
+      </div>
+      <div class="model-line" id="modelInfo">loading…</div>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="icon-btn menu" id="openSidebar" title="History">☰</button>
+      <span class="top-title">Story chat</span>
+      <span class="top-sub" id="topModel"></span>
+    </header>
+
+    <div class="messages" id="messages">
+      <div class="welcome" id="welcome">
+        <div class="welcome-logo">M</div>
+        <h2>What story should I write?</h2>
+        <p>Type a prompt below — for example
+          <button class="inline-chip" data-fill="Write a story about a brave cat in a big city">a brave cat in a big city</button> or
+          <button class="inline-chip" data-fill="Write a story about a girl who found a magic map">a girl who found a magic map</button>.
+          Generation takes ~20–30 s on CPU.</p>
+      </div>
+    </div>
+
+    <div class="composer">
+      <div class="settings">
+        <details>
+          <summary>⚙ Settings</summary>
+          <div class="settings-row">
+            <label>Length
+              <input id="tokens" type="range" min="50" max="512" step="10" value="350">
+              <span id="tokLabel" class="val">350</span>
+            </label>
+            <label>Creativity
+              <input id="temp" type="range" min="0.2" max="1.5" step="0.1" value="0.8">
+              <span id="tempLabel" class="val">0.8</span>
+            </label>
+          </div>
+        </details>
+      </div>
+      <div class="input-box">
+        <textarea id="prompt" rows="1" placeholder="Message StoryRAM…  (Enter to send, Shift+Enter for a new line)" maxlength="2000"></textarea>
+        <button class="send" id="send" title="Send">➤</button>
+      </div>
+      <div class="disclaimer" id="status">StoryRAM is a tiny 8.5M-parameter story model — it writes simple stories, not general answers.</div>
+    </div>
+  </main>
+
+</div>
+
+<div class="auth-overlay" id="authOverlay">
+  <div class="auth-card">
+    <div class="auth-logo">S</div>
+    <h2 id="authTitle">Create your account</h2>
+    <p class="auth-sub" id="authSub">Use your Google account, or sign up with your name, email and a password.</p>
+    <div id="googleBtn" class="google-btn-slot"></div>
+    <div class="divider" id="authDivider"><span>or</span></div>
+    <form id="authForm" class="auth-form" novalidate>
+      <input id="regName" type="text" placeholder="Full name" autocomplete="name" maxlength="100">
+      <input id="authEmail" type="email" placeholder="Email address" autocomplete="email" maxlength="200">
+      <input id="authPassword" type="password" placeholder="Password (min 6 characters)" autocomplete="current-password" maxlength="200">
+      <input id="regConfirm" type="password" placeholder="Confirm password" autocomplete="new-password" maxlength="200">
+      <button type="submit" id="authSubmit" class="auth-submit">Create account</button>
+    </form>
+    <button id="authToggle" class="auth-link" type="button">Already have an account? Log in</button>
+    <div class="auth-note" id="authNote"></div>
+  </div>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>

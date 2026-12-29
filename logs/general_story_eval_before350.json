@@ -1,0 +1,379 @@
+{
+  "checkpoint": "checkpoints/sft.pt",
+  "step": 2198,
+  "val_loss": 2.48665788769722,
+  "summary": {
+    "nonempty": 20,
+    "no_echo": 20,
+    "no_repetition": 17,
+    "eos_stop": 20,
+    "topic": 9
+  },
+  "overall": 7,
+  "total": 20,
+  "cases": [
+    {
+      "case": 1,
+      "instruction": "Write a story about a boy who slapped his boss.",
+      "keywords": [
+        "boy",
+        "boss",
+        "mad"
+      ],
+      "hits": 0,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": false
+      },
+      "pass": false,
+      "output": "Timmy's mom saw him very sad because he didn't want to share his toys with him. She told him to be careful and come to play with her toys. Timmy was happy to play with his toys, but he should stay away from the time and the end.\nSummary: Timmy is his favorite toys to take with his toys and a lot of toys in the park."
+    },
+    {
+      "case": 2,
+      "instruction": "Write a story about a brave cat in a big city.",
+      "keywords": [
+        "cat",
+        "city",
+        "big"
+      ],
+      "hits": 2,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": true
+      },
+      "pass": true,
+      "output": "Once upon a time, there was a small cat named Whiskers. Jerry was so cute, and powerful. Spot was always happy, and he loved to play with his friends.\nOne day, Teddy's mommy gave him a big hug and a big hug. Fluffy wanted to show his friends how he was so brave and happy. He said to his friends for a long time.\nMax's friends had a very idea. They put on all the animals, each put on on the bed. Fin smiled and clapped. The sun was even more beautiful, and it made him smile.\nSummary: Fluffy a little mouse named his friends were always looking for walks in a little house and they all day long. They always gave up a nice hug and went to have a fun day at the museum on their picnic and they went to play in a big room."
+    },
+    {
+      "case": 3,
+      "instruction": "Write a story about a girl who found a magic map.",
+      "keywords": [
+        "girl",
+        "map",
+        "magic"
+      ],
+      "hits": 0,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": false
+      },
+      "pass": false,
+      "output": "But then, she heard a noise in a tree. It was a big, green tree with her new hands. The tree was very big and friendly. Lily was very happy and went outside to play.\nBut when she was playing, the tree saw a big field. The tree was very small. The tree was very big, and it could eat. Lily was scared, but she knew she had to be gentle. She held the tree tightly and walked home, laughing.\nSummary: A big tree is a nice tree and likes to play with its friends and take care of the tree."
+    },
+    {
+      "case": 4,
+      "instruction": "Write a story about a robot who wants to be a doctor.",
+      "keywords": [
+        "robot",
+        "doctor"
+      ],
+      "hits": 1,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": true
+      },
+      "pass": true,
+      "output": "Her mom asked her what happened and she said, \"I know, please.\" Lily was happy and said goodbye. She showed her mom a new robot and a story to show, she had a special surprise.\nAs she opened the box, she saw a new coin that said, \"Wow, the sign is so beautiful!\" Her mom smiled and said, \"Yes, it's very special. Can I show it to you?\" Lily smiled and said, \"Yes, please!\" And they were very very happy.\nSummary: Lily loves to have her big, but she is a special thing that someone took for her friends and her best friend and they become friends."
+    },
+    {
+      "case": 5,
+      "instruction": "Write a story about a detective and a missing dog.",
+      "keywords": [
+        "dog",
+        "look"
+      ],
+      "hits": 1,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": true
+      },
+      "pass": true,
+      "output": "Later that day, Timmy's mom decided to be careful with the dog, so they started to share them and make sure it was time for him to take a bite. Timmy felt proud of himself for being brave and kind.\nSuddenly, Timmy's mom heard a coming from the voice. She told Timmy that it was okay to get the dog, so he wouldn't let them play with him. Timmy felt better and he couldn't help. His mom was grateful for Billy and they all played together and had a better day.\nSummary: Timmy finds a dog who loves to play with him by the dog, but is happy and proud of it. He learns that even though he needed help, he and his mom also learned his lesson about being brave and helping others."
+    },
+    {
+      "case": 6,
+      "instruction": "Write a story about a king who was afraid of the dark.",
+      "keywords": [
+        "king",
+        "dark"
+      ],
+      "hits": 0,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": false
+      },
+      "pass": false,
+      "output": "Suddenly, a gust of wind blew over into the sky. The birds were sad because they did not want to stop. But the people did not know the bird to leave the tree up. They thought it was a good idea.\nThe two birds in the tree and the animals became good friends. They played in the sun every day and had lots of fun. But they also laughed and went back to the tree. The park was happy and free too.\nSummary: A bunny finds a bird, but a bird hears a squirrel with a tree and shows it to the other animals in a nearby town. They play happily and play with the bird, and the birds be good friends."
+    },
+    {
+      "case": 7,
+      "instruction": "Write a story about a boy at a new school.",
+      "keywords": [
+        "boy",
+        "school"
+      ],
+      "hits": 0,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": false
+      },
+      "pass": false,
+      "output": "One day, Jack's mom had a surprise for him. She was so excited! He wanted to see something new. He looked around and saw a big, green ball. He wanted to see what he was inside. He ran to the big ball and said, \"Mommy, can you help me do the big ball?\"\nHis mom smiled and said, \"Yes, Jack! We can have it.\" Jack was excited. He grabbed the ball and it was so pretty!\nWhen they got back, they saw something new. It was a big, blue ball! Tommy and his mom laughed and smiled. They laughed and danced together.\nThey knew that they could always tell their mom about it. They lived happily ever after.\nSummary: Jack's mom and her mom go to the park and see a big ball in the park, but they go to the park, and he likes to play with his mom."
+    },
+    {
+      "case": 8,
+      "instruction": "Write a story about a woman who built a spaceship.",
+      "keywords": [
+        "woman",
+        "ship"
+      ],
+      "hits": 0,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": false,
+        "eos_stop": true,
+        "topic": false
+      },
+      "pass": false,
+      "output": "One day, a big house in the park. The mommy and dad were walking in the park. A little girl was playing near the park. As the tree came, something unexpected happened. The house was a big, scary house! The tree was not there. The dog was angry. The house was not friendly anymore. The house was a new friend. They played together in the slide.\nThe new friend would share the tree and the big house. The house was happy. They were very happy. The new place were friends. The big house was a new place where the dark. The house and the rain were friends. They played all day, and the house and the small house were the best of friends.\nA new place had a new place. They were happy, and they all lived happily ever after. They were all a new place."
+    },
+    {
+      "case": 9,
+      "instruction": "Write a story about a pirate and a hidden treasure.",
+      "keywords": [
+        "pirate",
+        "box"
+      ],
+      "hits": 0,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": false
+      },
+      "pass": false,
+      "output": "As they played, they saw a little frog running inside. The duck was scared, but then she remembered the frog's nest. She said, \"I don't know, I am scared.\" So, the frog and the frog walked up to the pond.\nAs they were walking, they saw a little frog. The frog was stuck in the water. The frog said, \"Do not be scared. We can play and take care of the frog.\" The frog was surprised. He felt good, and he gave the frog a hug.\nSummary: A frog named the frog is a bird and they play together in the pond, leaving their friendship."
+    },
+    {
+      "case": 10,
+      "instruction": "Write a story about a farmer and a rainy day.",
+      "keywords": [
+        "rain",
+        "day"
+      ],
+      "hits": 0,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": false
+      },
+      "pass": false,
+      "output": "A man named Max, a man and a little bird. Max had a lot of fun playing with the car, and they all played together. Max's mom and Max did not want to play with Max too. They wanted to play with their toys, but Max was too small.\n\"No, that's my car!\" Max shouted. \"We can play with you so much!\" Spot felt sad and cried. \"I am sorry,\" he said. \"I am sorry I wanted to play with you.\"\n\"I like your car,\" Max said. \"But don't have to get angry and hurt you.\"\nTom was sad for play with the car, but he could not have any friends. He wished he had been more careful and couldn't play with Spot. Timmy felt sad and didn't know what happened.\n\"I know, Max,\" Max said. \"Let's play with Max together so we can play nicely together.\"\nTom learned his lesson and promised to be careful with Max again. He also learned that even though he was kind and helped him play, he would always"
+    },
+    {
+      "case": 11,
+      "instruction": "Write a story about a birthday party with too much cake.",
+      "keywords": [
+        "cake",
+        "party"
+      ],
+      "hits": 0,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": false
+      },
+      "pass": false,
+      "output": "\"Look, Tim. Can I play with your mom?\" Tim asked. Tim said, \"Yes, let's build together.\" They searched together and searched.\nThey found a game, a game, a game, and a game, they forgot about being kind. Tim and Tim played together every day, and the game would have fun.\nSummary: \"Maybe we can build a game!\" Tim and Tim played with the game, and Tim knew they would make a great game. But then, something unexpected happened. The game was a big, shiny game where they could play together, and it was not so dirty. They were both sad and felt good at all."
+    },
+    {
+      "case": 12,
+      "instruction": "Write a story about a lost letter and a kind man.",
+      "keywords": [
+        "letter",
+        "man"
+      ],
+      "hits": 1,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": true
+      },
+      "pass": true,
+      "output": "Once upon a time there was a big old man who wanted to go on a adventure. He wanted to go on an adventure. So he went to the park and got out the big walk.\nAs he got out his way, he saw a small man. The man said, \"If you come and come to the park and watch the birds play!\" The man smiled and clapped his head as the man watched one.\nThe man walked away, and the man was happy. He was tired and he thanked the man for his help. The man was so happy that he could protect his adventure in the park.\nSummary: A man and a man takes a close park and goes to the park to visit the park. They find a big man and a boy and a man gets a safe house."
+    },
+    {
+      "case": 13,
+      "instruction": "Write a story about a dragon who liked to read books.",
+      "keywords": [
+        "dragon",
+        "book"
+      ],
+      "hits": 1,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": false,
+        "eos_stop": true,
+        "topic": true
+      },
+      "pass": false,
+      "output": "Anna likes to write pictures on different colors. She has many colors of flowers, dolls, books, pictures and pictures. Anna loves to read her pictures. She also likes to read books and books. Sometimes she says she is good at books.\nOne day, Anna is school. She is very proud of her family. She goes to her room and puts on her hair and the book. She gives them the book and says, \"This is the best castle ever!\" She holds a book of her books and says, \"No, Mom, it is my birthday!\" She says, \"I can draw a book with you, Anna.\"\nAnna thinks for a moment. She says, \"No, Anna, that is for Anna. It is red and green. No one is. I will make it better soon.\" She tells Sara to her friends. She says, \"Maybe Anna is in the house. I will make you happy. I will have a new book. I want to make it good. It is very pretty.\"\nAnna likes and tries to make a song. She looks"
+    },
+    {
+      "case": 14,
+      "instruction": "Write a story about a boy who was scared of the dark.",
+      "keywords": [
+        "boy",
+        "dark"
+      ],
+      "hits": 1,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": true
+      },
+      "pass": true,
+      "output": "Once there was a boy and a boy. His name was John and he was three years old. One day he had two way to play with his toy cars.\nSam was so excited to go outside to play with the toy car. He could go on a bench and he took it to his house.\nJohn's mom said, \"Be careful, John. It's so nice to go.\"\nJohn was excited. He could hear this she had to go outside. He went to the street and asked, \"What is this?\"\nHis mom smiled. She said, \"But you can go and explore the park.\"\nBilly smiled and said, \"Yes, it's nice. It is hard in the park. I am so excited.\"\nThe two of them went outside. They started to play, but it was a sunny day and he was not determined about them. He could see them, the truck got a rope.\nJohn smiled and said, \"Let's go, let's go!\" He was excited. He took the truck and ran away.\nJohn was"
+    },
+    {
+      "case": 15,
+      "instruction": "Write a story about a team winning a big game.",
+      "keywords": [
+        "game",
+        "ball"
+      ],
+      "hits": 0,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": false
+      },
+      "pass": false,
+      "output": "One day, Jack and Lily were playing in the park. They saw a big tree with the tree. Then, Jack looked at the tree and it started to rain. It was so high that it broke.\nJack and Lily were sad and angry. They wanted to go inside the tree and play too. They wanted to find a long time.\nThey walked to the tree and got a small tree that was going to the small tree. It was so bright and warm. The tree was so high that they could jump and laugh. Jack watched and Lily laughed with a little smile.\nAs they were playing, they realized they had lost. Jack said, \"Let's go play, Lily.\" Lily smiled and said, \"Okay, John, let's play and play!\"\nThey all had fun, where they could play and they had so much fun. They learned that even though it was still right, so they still remembered to be safe and share the tree."
+    },
+    {
+      "case": 16,
+      "instruction": "Write a story about a girl who saved a bird.",
+      "keywords": [
+        "girl",
+        "bird"
+      ],
+      "hits": 1,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": false,
+        "eos_stop": true,
+        "topic": true
+      },
+      "pass": false,
+      "output": "The bird was very big and strong. The bird had a shiny rock that could fall. It flew around in the wind and the bird could fly. It landed in the air and the bird was very happy.\nInside the tree was a little bird. The bird was very happy. It turned its wings and flew away. The bird was happy that the bird was safe.\nThe bird was so happy to be back and the bird. But then, something unexpected happened. The bird landed in the cage and the bird was happy. The bird was very happy. The bird and the bird became friends. They became best of friends and were best friends. They always stayed in the park every day and the bird is a new friend."
+    },
+    {
+      "case": 17,
+      "instruction": "Write a story about a midnight snack in the kitchen.",
+      "keywords": [
+        "kitchen",
+        "cat"
+      ],
+      "hits": 1,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": true
+      },
+      "pass": true,
+      "output": "One day, a little girl named Grace came to the kitchen. She was very curious. She was looking for things. \nThen, she saw a big bowl. She said, \"Wow, that's a big bowl! Can I open it?\" \nShe opened the bowl and saw a big mess. Ella said, \"Yes, you can help me.\" \nThe bowl was very happy and thanked Daisy. From then on, Ann always knew that sometimes it's important to help others, even when we find anything you need to eat.\nSummary: Emily goes to the kitchen and found a big jar of jam she finds in the oven. She was so proud of her drink and was happy to have found it.\nSummary: A girl named Emily and her friend Timmy tell her a big hug and have a yummy food."
+    },
+    {
+      "case": 18,
+      "instruction": "Write a story about a flower that talked to the sun.",
+      "keywords": [
+        "flower",
+        "sun"
+      ],
+      "hits": 1,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": true
+      },
+      "pass": true,
+      "output": "Summary: A sky and a wind is very strong, even higher and higher than a tree. This wind is flying high and higher, so it flew around the sky and higher.\nOne day, a bird flew down the sky. The bird flew down and higher, faster and higher. The bird was scared but stayed higher than the storm.\nThe bird was very frustrated and couldn't fly, so the bird stayed. Suddenly, the bird heard a sound. It was a bird and it had a hole in its beak. The bird was so happy and flew around, enjoying the sun.\nThe bird was having lots of fun. It was so much fun! The bird was so happy. The bird flew away together and flew in the sky. It was no longer happy to have a friend with its family!"
+    },
+    {
+      "case": 19,
+      "instruction": "Write a story about a boy and his father fixing a bike.",
+      "keywords": [
+        "boy",
+        "bike"
+      ],
+      "hits": 0,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": false
+      },
+      "pass": false,
+      "output": "His mom came to a store. She was curious and wanted to get there. So she got to the store to see who there. She saw many things and animals. She saw many things and toys. She saw some toys and toys. She was very happy.\nThe people saw her mom with the toys. She saw her mom standing on the car. She had a car! She was very happy. She gave her a big hug and a hug. She said she was proud of her party.\nHis mom smiled and said they were happy. She said they had lots of toys and toys. She said they were very happy. She gave them a kiss and a hug. He said they were proud of her. He went back to bed.\nSummary: Gan is happy."
+    },
+    {
+      "case": 20,
+      "instruction": "Write a story about a queen who lost her crown.",
+      "keywords": [
+        "queen",
+        "hat"
+      ],
+      "hits": 0,
+      "checks": {
+        "nonempty": true,
+        "no_echo": true,
+        "no_repetition": true,
+        "eos_stop": true,
+        "topic": false
+      },
+      "pass": false,
+      "output": "One day, there was a lady who were singing a picture of the picture of the picture. She had a big smile.\nThe lady was very happy. She had a lot of the picture on the couch. The lady said, \"Thank you, woman!\"\nThe lady smiled and said, \"Yes, can!\"\nThe lady and the lady went to see the picture of the lady's picture. They were very happy. They all sat together and had lots of fun.\nSummary: a little lady named Lily gets a picture full of her flower, and a happy picture of a big smile to do."
+    }
+  ]
+}
