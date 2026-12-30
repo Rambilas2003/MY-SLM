@@ -158,9 +158,15 @@ class LoginRequest(BaseModel):
 
 @app.get('/')
 def index() -> FileResponse:
+    return FileResponse(ROOT / 'app' / 'static' / 'landing.html')
+
+
+@app.get('/chat')
+def chat() -> FileResponse:
     return FileResponse(ROOT / 'app' / 'static' / 'index.html')
 
 
+@app.get('/health')
 @app.get('/api/health')
 def health() -> dict:
     return {
