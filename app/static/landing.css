@@ -79,15 +79,28 @@ main, header.nav, footer.foot { position: relative; z-index: 1; }
   background-clip: text;
   color: transparent;
 }
-.nav-links { display: flex; gap: 52px; margin-left: auto; }
-.nav-links a {
+.nav-links { display: flex; gap: 14px; margin-left: auto; }
+.nav-btn {
+  background: rgba(255, 255, 255, .06);
+  border: 1px solid rgba(255, 255, 255, .18);
   color: var(--text);
-  text-decoration: none;
-  font-size: 1.05rem;
+  font-family: inherit;
+  font-size: 1rem;
   font-weight: 700;
-  opacity: .95;
+  padding: 10px 22px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background .18s, border-color .18s, box-shadow .18s, transform .18s;
 }
-.nav-links a:hover { color: #d8b4fe; }
+.nav-btn:hover, .nav-btn:focus-visible {
+  background: rgba(168, 85, 247, .22);
+  border-color: #c084fc;
+  box-shadow: 0 0 22px rgba(168, 85, 247, .35);
+  color: #fff;
+  outline: none;
+  transform: translateY(-1px);
+}
+.nav-btn:active { transform: translateY(0); }
 .nav-toggle {
   display: none;
   background: var(--glass);
@@ -226,7 +239,7 @@ body.modal-open { overflow: hidden; }
 }
 .modal-close:hover { border-color: #c084fc; color: #d8b4fe; }
 
-.feature-track {
+.feature-track, .how-track {
   display: flex;
   gap: 20px;
   overflow-x: auto;
@@ -235,8 +248,11 @@ body.modal-open { overflow: hidden; }
   scrollbar-color: rgba(168, 85, 247, .6) transparent;
   padding-bottom: 8px;
 }
-.feature-track::-webkit-scrollbar { height: 6px; }
-.feature-track::-webkit-scrollbar-thumb { background: rgba(168, 85, 247, .6); border-radius: 6px; }
+.feature-track::-webkit-scrollbar, .how-track::-webkit-scrollbar { height: 6px; }
+.feature-track::-webkit-scrollbar-thumb, .how-track::-webkit-scrollbar-thumb {
+  background: rgba(168, 85, 247, .6);
+  border-radius: 6px;
+}
 .feature-card {
   flex: 0 0 520px;
   max-width: 100%;
@@ -249,6 +265,13 @@ body.modal-open { overflow: hidden; }
   background: linear-gradient(155deg, #231642, #180e30);
   border: 1px solid rgba(139, 116, 200, .24);
   box-shadow: 0 14px 40px rgba(8, 3, 24, .45);
+}
+.how-card { align-items: center; }
+.how-track .step-n {
+  margin: 0;
+  font-size: 1.25rem;
+  width: 64px; height: 64px; flex: 0 0 64px;
+  border-radius: 16px;
 }
 .f-icon {
   width: 64px; height: 64px; flex: 0 0 64px;
@@ -313,6 +336,7 @@ body.modal-open { overflow: hidden; }
     padding: 12px 20px;
   }
   .nav-links.open { display: flex; }
+  .nav-btn { width: 100%; text-align: left; }
   .nav-toggle { display: block; margin-left: auto; }
   .hero { padding-top: 110px; padding-bottom: 200px; }
 }

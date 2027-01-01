@@ -15,11 +15,11 @@
     <span class="brand-icon" aria-hidden="true">📖</span>
     <span class="brand-word">Story<span class="grad">RAM</span></span>
   </a>
-  <nav class="nav-links">
-    <a href="#features" id="featuresBtn">Features</a>
-    <a href="#how">How It Works</a>
+  <nav class="nav-links" id="navLinks">
+    <button class="nav-btn" type="button" data-open="featuresModal">Features</button>
+    <button class="nav-btn" type="button" data-open="howModal">How It Works</button>
   </nav>
-  <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+  <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation">☰</button>
 </header>
 
 <main>
@@ -64,7 +64,7 @@
     </svg>
   </section>
 
-  <section class="how" id="how">
+  <section class="how" id="how-section">
     <h2 class="sec-title">How It Works</h2>
     <div class="steps">
       <div class="step glass"><span class="step-n">1</span><h4>Create your account</h4><p>Sign in with Google, or sign up with your name, email and password.</p></div>
@@ -124,44 +124,98 @@
   </div>
 </div>
 
+<!-- How It Works popup -->
+<div class="modal" id="howModal" role="dialog" aria-modal="true" aria-labelledby="howTitle" aria-hidden="true">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-panel">
+    <div class="modal-head">
+      <h2 id="howTitle">How It Works</h2>
+      <button class="modal-close" type="button" data-close aria-label="Close how it works">✕</button>
+    </div>
+    <div class="how-track" id="howTrack">
+      <article class="feature-card how-card">
+        <span class="step-n">1</span>
+        <div class="f-text">
+          <h4>Create your account</h4>
+          <p>Sign in with Google, or sign up with your name, email and password. Your account is stored locally on this PC.</p>
+        </div>
+      </article>
+      <article class="feature-card how-card">
+        <span class="step-n">2</span>
+        <div class="f-text">
+          <h4>Write a prompt</h4>
+          <p>Describe the story you want — a character, a quest, a mood — or use a structured SLM-style command.</p>
+        </div>
+      </article>
+      <article class="feature-card how-card">
+        <span class="step-n">3</span>
+        <div class="f-text">
+          <h4>Get your story</h4>
+          <p>StoryRAM generates a complete story in ~20–30 seconds, right in your browser. Save it as a .txt or copy it.</p>
+        </div>
+      </article>
+    </div>
+    <div class="modal-foot">
+      <button class="scroll-btn" id="howScrollLeft" type="button" aria-label="Previous steps">←</button>
+      <button class="scroll-btn" id="howScrollRight" type="button" aria-label="Next steps">→</button>
+    </div>
+  </div>
+</div>
+
 <script>
 const navToggle = document.getElementById('navToggle');
-const navLinks = document.querySelector('.nav-links');
+const navLinks = document.getElementById('navLinks');
 navToggle.addEventListener('click', () => navLinks.classList.toggle('open'));
 
-const modal = document.getElementById('featuresModal');
-const track = document.getElementById('featureTrack');
+const modals = document.querySelectorAll('.modal');
+let activeModal = null;
 
-function openFeatures() {
+function openModal(id) {
+  const modal = document.getElementById(id);
+  if (!modal) return;
+  closeModal();
+  activeModal = modal;
   modal.classList.add('open');
   modal.setAttribute('aria-hidden', 'false');
   document.body.classList.add('modal-open');
   navLinks.classList.remove('open');
-  track.scrollLeft = 0;
+  const track = modal.querySelector('.feature-track, .how-track');
+  if (track) track.scrollLeft = 0;
+  const closeBtn = modal.querySelector('.modal-close');
+  if (closeBtn) closeBtn.focus();
 }
-function closeFeatures() {
-  modal.classList.remove('open');
-  modal.setAttribute('aria-hidden', 'true');
+
+function closeModal() {
+  if (!activeModal) return;
+  activeModal.classList.remove('open');
+  activeModal.setAttribute('aria-hidden', 'true');
+  activeModal = null;
   document.body.classList.remove('modal-open');
-  if (location.hash === '#features') {
+  if (location.hash === '#features' || location.hash === '#how') {
     history.replaceState(null, '', location.pathname + location.search);
   }
 }
 
-document.getElementById('featuresBtn').addEventListener('click', (e) => {
-  e.preventDefault();
-  openFeatures();
+document.querySelectorAll('[data-open]').forEach(btn => {
+  btn.addEventListener('click', () => openModal(btn.dataset.open));
 });
-modal.querySelectorAll('[data-close]').forEach(el => el.addEventListener('click', closeFeatures));
+modals.forEach(modal => {
+  modal.querySelectorAll('[data-close]').forEach(el => el.addEventListener('click', closeModal));
+});
 document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape' && modal.classList.contains('open')) closeFeatures();
+  if (e.key === 'Escape') closeModal();
 });
-if (location.hash === '#features') openFeatures();
+if (location.hash === '#features') openModal('featuresModal');
+if (location.hash === '#how') openModal('howModal');
 
 document.getElementById('scrollLeft').addEventListener('click',
-  () => track.scrollBy({ left: -540, behavior: 'smooth' }));
+  () => document.getElementById('featureTrack').scrollBy({ left: -540, behavior: 'smooth' }));
 document.getElementById('scrollRight').addEventListener('click',
-  () => track.scrollBy({ left: 540, behavior: 'smooth' }));
+  () => document.getElementById('featureTrack').scrollBy({ left: 540, behavior: 'smooth' }));
+document.getElementById('howScrollLeft').addEventListener('click',
+  () => document.getElementById('howTrack').scrollBy({ left: -540, behavior: 'smooth' }));
+document.getElementById('howScrollRight').addEventListener('click',
+  () => document.getElementById('howTrack').scrollBy({ left: 540, behavior: 'smooth' }));
 </script>
 </body>
 </html>
