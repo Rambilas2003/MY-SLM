@@ -235,8 +235,19 @@ function showApp(user) {
   $('authOverlay').style.display = 'none';
   if (user) {
     $('userChip').style.display = 'flex';
-    $('userName').textContent = user.name || user.email || 'Account';
-    if (user.picture) $('userPic').src = user.picture;
+    const label = (user.name || user.email || 'Account').trim();
+    $('userName').textContent = label;
+    const initial = label.charAt(0).toUpperCase() || 'A';
+    $('userInitial').textContent = initial;
+    if (user.picture) {
+      $('userPic').src = user.picture;
+      $('userPic').style.display = '';
+      $('userInitial').style.display = 'none';
+    } else {
+      $('userPic').removeAttribute('src');
+      $('userPic').style.display = 'none';
+      $('userInitial').style.display = '';
+    }
   }
   fetchHealth();
 }
@@ -244,6 +255,10 @@ function showApp(user) {
 function showLogin() {
   $('authOverlay').style.display = 'flex';
   $('userChip').style.display = 'none';
+  $('userInitial').textContent = '';
+  $('userPic').removeAttribute('src');
+  $('userPic').style.display = 'none';
+  $('userInitial').style.display = '';
   setAuthMode('register');
 }
 
