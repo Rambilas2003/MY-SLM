@@ -43,12 +43,12 @@ body {
   opacity: .65;
 }
 
-main, header.nav, footer.foot { position: relative; z-index: 1; }
+main, footer.foot { position: relative; z-index: 1; }
 
 /* ---- nav ---- */
 .nav {
   position: relative;
-  z-index: 3;
+  z-index: 10;
   display: flex;
   align-items: center;
   gap: 26px;
