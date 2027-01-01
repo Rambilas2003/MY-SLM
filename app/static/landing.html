@@ -9,69 +9,59 @@
 <body>
 
 <div class="stars" aria-hidden="true"></div>
-<div class="glow glow-1" aria-hidden="true"></div>
-<div class="glow glow-2" aria-hidden="true"></div>
-<div class="glow glow-3" aria-hidden="true"></div>
 
 <header class="nav">
   <a class="brand" href="/">
-    <span class="brand-icon">📖</span>
+    <span class="brand-icon" aria-hidden="true">📖</span>
     <span class="brand-word">Story<span class="grad">RAM</span></span>
   </a>
   <nav class="nav-links">
-    <a href="#features">Features</a>
+    <a href="#features" id="featuresBtn">Features</a>
     <a href="#how">How It Works</a>
-    <a href="#pricing">Pricing</a>
-    <a href="https://github.com/Rambilas2003/MY-SLM" target="_blank" rel="noopener">Docs</a>
   </nav>
-  <a class="btn btn-nav" href="/chat">Try Now <span class="arrow">→</span></a>
-  <button class="nav-toggle" id="navToggle">☰</button>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
 </header>
 
 <main>
   <section class="hero">
-    <h1>Turn SLM Commands into <span class="grad">Stories</span></h1>
-    <p class="tagline">Give a prompt, run an SLM command, and instantly generate creative, structured stories.</p>
-    <div class="hero-rule" aria-hidden="true"></div>
-  </section>
+    <div class="hero-inner">
+      <h1>Turn SLM Commands<br>into <span class="grad-strong">Stories</span></h1>
+      <div class="hero-rule" aria-hidden="true"></div>
+      <a class="btn btn-glow" href="/chat">✦ &nbsp;Get Started <span class="arrow">→</span></a>
+    </div>
 
-  <section class="showcase" id="demo">
-    <div class="window glass">
-      <div class="win-head">
-        <span class="brand small"><span class="brand-icon">📖</span> Story<span class="grad">RAM</span></span>
-        <span class="dots"><i class="d r"></i><i class="d y"></i><i class="d g"></i></span>
-      </div>
-      <div class="win-body">
-        <div class="pane">
-          <div class="pane-label">&lt;/&gt; SLM Command / Prompt</div>
-          <div class="cmd glass-inner">/story&nbsp; genre=<span class="k">fantasy</span>&nbsp; tone=<span class="k">epic</span><br>hero=<span class="k">young mage</span>&nbsp; quest=<span class="k">find the</span><br><span class="k">hidden moon temple</span></div>
-          <a class="btn btn-glow" href="/chat">✦ Generate Story</a>
-        </div>
-        <div class="pane">
-          <div class="pane-label">📖 Generated Story</div>
-          <div class="story glass-inner">
-            <h3>The Moon Temple Quest</h3>
-            <p>In the kingdom of Eryndor, a young mage named Kael discovered an ancient map that whispered of a forgotten place—the Hidden Moon Temple, said to hold the power to awaken the world's fading magic.</p>
-            <p>With his staff, his wit, and a heart full of courage, Kael set out across misty forests and luminous mountains, unaware that the temple was not just a destination, but a trial that would reveal the true source of his power…</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="features" id="features">
-    <div class="feature glass">
-      <div class="f-icon">✍️</div>
-      <div><h4>Prompt-to-Story</h4><p>Turn simple prompts or structured SLM commands into rich, coherent stories.</p></div>
-    </div>
-    <div class="feature glass">
-      <div class="f-icon">🧠</div>
-      <div><h4>SLM Powered</h4><p>Built on an efficient 8.5M-parameter model for high-quality, controllable storytelling — trained from scratch.</p></div>
-    </div>
-    <div class="feature glass">
-      <div class="f-icon">⚡</div>
-      <div><h4>Fast Creative Output</h4><p>Generate complete, well-structured stories in seconds, from short tales to epic adventures.</p></div>
-    </div>
+    <svg class="waves" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="wavePurple" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#a855f7" stop-opacity=".75"/>
+          <stop offset="40%" stop-color="#7c3aed" stop-opacity=".35"/>
+          <stop offset="78%" stop-color="#c084fc" stop-opacity=".95"/>
+          <stop offset="100%" stop-color="#e879f9" stop-opacity=".9"/>
+        </linearGradient>
+        <linearGradient id="waveBlue" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#6366f1" stop-opacity="0"/>
+          <stop offset="48%" stop-color="#22d3ee" stop-opacity=".9"/>
+          <stop offset="80%" stop-color="#60a5fa" stop-opacity=".9"/>
+          <stop offset="100%" stop-color="#a855f7" stop-opacity=".5"/>
+        </linearGradient>
+        <linearGradient id="waveFill" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#4c1d95" stop-opacity=".55"/>
+          <stop offset="100%" stop-color="#0b0320" stop-opacity="0"/>
+        </linearGradient>
+        <filter id="waveGlow" x="-10%" y="-40%" width="120%" height="180%">
+          <feGaussianBlur stdDeviation="9"/>
+        </filter>
+      </defs>
+      <path d="M-20,80 C220,20 420,195 760,198 C1050,200 1220,38 1460,42 L1460,260 L-20,260 Z" fill="url(#waveFill)"/>
+      <path d="M-20,80 C220,20 420,195 760,198 C1050,200 1220,38 1460,42"
+            fill="none" stroke="url(#wavePurple)" stroke-width="10" filter="url(#waveGlow)" opacity=".75"/>
+      <path d="M-20,80 C220,20 420,195 760,198 C1050,200 1220,38 1460,42"
+            fill="none" stroke="url(#wavePurple)" stroke-width="2"/>
+      <path d="M360,265 C680,175 960,185 1460,105"
+            fill="none" stroke="url(#waveBlue)" stroke-width="10" filter="url(#waveGlow)" opacity=".65"/>
+      <path d="M360,265 C680,175 960,185 1460,105"
+            fill="none" stroke="url(#waveBlue)" stroke-width="2"/>
+    </svg>
   </section>
 
   <section class="how" id="how">
@@ -83,15 +73,8 @@
     </div>
   </section>
 
-  <section class="pricing" id="pricing">
-    <div class="price glass">
-      <h4>Free — forever</h4>
-      <p>StoryRAM runs entirely on your own PC. No cloud costs, no subscriptions, no data leaves your machine.</p>
-    </div>
-  </section>
-
   <section class="cta">
-    <a class="btn btn-big" href="/chat">Start Creating Stories <span class="arrow">→</span></a>
+    <a class="btn btn-big" href="/chat">✦ &nbsp;Get Started <span class="arrow">→</span></a>
   </section>
 </main>
 
@@ -103,10 +86,82 @@
   <span>8.5M-parameter model, trained from scratch</span>
 </footer>
 
+<!-- Features popup -->
+<div class="modal" id="featuresModal" role="dialog" aria-modal="true" aria-labelledby="featuresTitle" aria-hidden="true">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-panel">
+    <div class="modal-head">
+      <h2 id="featuresTitle">Features</h2>
+      <button class="modal-close" type="button" data-close aria-label="Close features">✕</button>
+    </div>
+    <div class="feature-track" id="featureTrack">
+      <article class="feature-card">
+        <div class="f-icon">✍️</div>
+        <div class="f-text">
+          <h4>Prompt-to-Story</h4>
+          <p>Turn simple prompts or structured SLM commands into stories, with a character, a setting, and a plot.</p>
+        </div>
+      </article>
+      <article class="feature-card">
+        <div class="f-icon">🧠</div>
+        <div class="f-text">
+          <h4>SLM Powered</h4>
+          <p>Built on a compact 8.5M-parameter model trained from scratch — no pretrained weights, no cloud API.</p>
+        </div>
+      </article>
+      <article class="feature-card">
+        <div class="f-icon">⚡</div>
+        <div class="f-text">
+          <h4>Runs on Your PC</h4>
+          <p>Local CPU generation, your prompts never leave your machine, and no subscriptions or usage limits.</p>
+        </div>
+      </article>
+    </div>
+    <div class="modal-foot">
+      <button class="scroll-btn" id="scrollLeft" type="button" aria-label="Previous features">←</button>
+      <button class="scroll-btn" id="scrollRight" type="button" aria-label="Next features">→</button>
+    </div>
+  </div>
+</div>
+
 <script>
-document.getElementById('navToggle').addEventListener('click', function () {
-  document.querySelector('.nav-links').classList.toggle('open');
+const navToggle = document.getElementById('navToggle');
+const navLinks = document.querySelector('.nav-links');
+navToggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+
+const modal = document.getElementById('featuresModal');
+const track = document.getElementById('featureTrack');
+
+function openFeatures() {
+  modal.classList.add('open');
+  modal.setAttribute('aria-hidden', 'false');
+  document.body.classList.add('modal-open');
+  navLinks.classList.remove('open');
+  track.scrollLeft = 0;
+}
+function closeFeatures() {
+  modal.classList.remove('open');
+  modal.setAttribute('aria-hidden', 'true');
+  document.body.classList.remove('modal-open');
+  if (location.hash === '#features') {
+    history.replaceState(null, '', location.pathname + location.search);
+  }
+}
+
+document.getElementById('featuresBtn').addEventListener('click', (e) => {
+  e.preventDefault();
+  openFeatures();
 });
+modal.querySelectorAll('[data-close]').forEach(el => el.addEventListener('click', closeFeatures));
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && modal.classList.contains('open')) closeFeatures();
+});
+if (location.hash === '#features') openFeatures();
+
+document.getElementById('scrollLeft').addEventListener('click',
+  () => track.scrollBy({ left: -540, behavior: 'smooth' }));
+document.getElementById('scrollRight').addEventListener('click',
+  () => track.scrollBy({ left: 540, behavior: 'smooth' }));
 </script>
 </body>
 </html>
