@@ -81,6 +81,11 @@ def init_auth_db() -> None:
             token TEXT PRIMARY KEY,
             user_id INTEGER NOT NULL REFERENCES users(id),
             expires_at TEXT NOT NULL)''')
+        con.execute('''CREATE TABLE IF NOT EXISTS password_resets (
+            token_hash TEXT PRIMARY KEY,
+            user_id INTEGER NOT NULL REFERENCES users(id),
+            expires_at TEXT NOT NULL,
+            used INTEGER NOT NULL DEFAULT 0)''')
         cols = {r[1] for r in con.execute('PRAGMA table_info(users)').fetchall()}
         if 'password_hash' not in cols:
             con.execute('ALTER TABLE users ADD COLUMN password_hash TEXT')
@@ -154,6 +159,15 @@ class RegisterRequest(BaseModel):
 class LoginRequest(BaseModel):
     email: str = Field(min_length=3, max_length=200)
     password: str = Field(min_length=1, max_length=200)
+
+
+class ForgotRequest(BaseModel):
+    email: str = Field(min_length=3, max_length=200)
+
+
+class ResetRequest(BaseModel):
+    token: str = Field(min_length=20, max_length=200)
+    password: str = Field(min_length=6, max_length=200)
 
 
 @app.get('/')
@@ -248,6 +262,48 @@ def auth_login(req: LoginRequest):
     token, expires_at = create_session(user['id'])
     return {'token': token, 'expires_at': expires_at, 'is_new_account': False,
             'user': user_payload(user)}
+
+
+@app.post('/api/auth/forgot-password')
+def auth_forgot(req: ForgotRequest):
+    """Create a one-time 15-minute reset token.
+
+    This app has no mail server, so the token is returned to the local browser
+    rather than emailed. Only the SHA-256 hash of the token is stored.
+    """
+    email = req.email.strip().lower()
+    reset_token = None
+    with db() as con:
+        row = con.execute('SELECT id FROM users WHERE lower(email) = ? AND password_hash IS NOT NULL',
+                          (email,)).fetchone()
+        if row is not None:
+            reset_token = secrets.token_urlsafe(32)
+            token_hash = hashlib.sha256(reset_token.encode('utf-8')).hexdigest()
+            expires_at = (dt.datetime.now(dt.timezone.utc)
+                          + dt.timedelta(minutes=15)).isoformat(timespec='seconds')
+            con.execute('DELETE FROM password_resets WHERE user_id = ?', (row['id'],))
+            con.execute('INSERT INTO password_resets (token_hash, user_id, expires_at) VALUES (?, ?, ?)',
+                        (token_hash, row['id'], expires_at))
+    return {'ok': True,
+            'message': 'If an account with that email has a password, a one-time reset link is ready below.',
+            'reset_token': reset_token,
+            'expires_in_minutes': 15}
+
+
+@app.post('/api/auth/reset-password')
+def auth_reset(req: ResetRequest):
+    token_hash = hashlib.sha256(req.token.strip().encode('utf-8')).hexdigest()
+    now = now_iso()
+    with db() as con:
+        row = con.execute('SELECT user_id, expires_at, used FROM password_resets WHERE token_hash = ?',
+                          (token_hash,)).fetchone()
+        if row is None or row['used'] or row['expires_at'] < now:
+            raise HTTPException(400, 'This reset link is invalid or has expired. Request a new one.')
+        password_hash = hash_password(req.password)
+        con.execute('UPDATE users SET password_hash = ? WHERE id = ?', (password_hash, row['user_id']))
+        con.execute('UPDATE password_resets SET used = 1 WHERE token_hash = ?', (token_hash,))
+        con.execute('DELETE FROM sessions WHERE user_id = ?', (row['user_id'],))
+    return {'ok': True, 'message': 'Password updated. Please log in with your new password.'}
 
 
 @app.post('/api/auth/google')

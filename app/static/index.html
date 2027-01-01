@@ -87,7 +87,16 @@
       <input id="regConfirm" type="password" placeholder="Confirm password" autocomplete="new-password" maxlength="200">
       <button type="submit" id="authSubmit" class="auth-submit">Create account</button>
     </form>
+    <button id="forgotLink" class="auth-link" type="button" style="display:none">Forgot password?</button>
     <button id="authToggle" class="auth-link" type="button">Already have an account? Log in</button>
+    <div id="resetLinkBox" class="reset-box" style="display:none">
+      <p class="reset-hint" id="resetLinkNote">No email is sent by this local app — use the one-time link below within 15 minutes.</p>
+      <a id="resetLink" class="reset-link" href="#"></a>
+      <div class="reset-actions">
+        <button id="copyResetLink" class="mini-btn" type="button">Copy link</button>
+        <button id="useResetLink" class="mini-btn primary" type="button">Set new password →</button>
+      </div>
+    </div>
     <div class="auth-note" id="authNote"></div>
   </div>
 </div>

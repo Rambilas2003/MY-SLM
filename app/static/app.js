@@ -28,6 +28,14 @@ function authHeaders() {
 }
 
 async function initAuth() {
+  const params = new URLSearchParams(location.search);
+  const linkToken = params.get('reset');
+  if (linkToken) {
+    resetToken = linkToken;
+    showLogin();
+    setAuthMode('reset');
+    return;
+  }
   const session = getSession();
   if (session && session.token) {
     showApp(session.user);
@@ -41,6 +49,7 @@ async function initAuth() {
     $('authNote').textContent = 'Backend offline — start the server (run_app.bat) and reload.';
     return;
   }
+  googleConfigured = !!cfg.client_id;
   if (!cfg.client_id) {
     $('googleBtn').style.display = 'none';
     $('authDivider').style.display = 'none';
@@ -102,27 +111,66 @@ function finishAuth(data, message) {
 /* ---- traditional email/password auth ---- */
 const EMAIL_RE = /^\S+@\S+\.\S+$/;
 let authMode = 'register';
+let resetToken = '';
+let lastEmail = '';
+let googleConfigured = false;
 
 function setAuthMode(mode) {
   authMode = mode;
   const isRegister = mode === 'register';
+  const isReset = mode === 'reset';
+  const isForgot = mode === 'forgot';
   $('regName').style.display = isRegister ? '' : 'none';
-  $('regConfirm').style.display = isRegister ? '' : 'none';
-  $('authTitle').textContent = isRegister ? 'Create your account' : 'Welcome back';
+  $('authEmail').style.display = (isRegister || mode === 'login' || isForgot) ? '' : 'none';
+  $('authPassword').style.display = (isRegister || mode === 'login' || isReset) ? '' : 'none';
+  $('regConfirm').style.display = (isRegister || isReset) ? '' : 'none';
+  $('googleBtn').style.display = (isRegister || mode === 'login') && googleConfigured ? '' : 'none';
+  $('authDivider').style.display = (isRegister || mode === 'login') && googleConfigured ? '' : 'none';
+  $('forgotLink').style.display = mode === 'login' ? '' : 'none';
+  if (!isForgot) $('resetLinkBox').style.display = 'none';
+  $('authTitle').textContent = isRegister ? 'Create your account'
+    : isForgot ? 'Reset your password'
+    : isReset ? 'Set a new password' : 'Welcome back';
   $('authSub').textContent = isRegister
     ? 'Use your Google account, or sign up with your name, email and a password.'
+    : isForgot ? 'Enter your account email to generate a one-time reset link.'
+    : isReset ? 'Choose a new password for your account.'
     : 'Log in with your email and password, or use Google.';
-  $('authSubmit').textContent = isRegister ? 'Create account' : 'Log in';
-  $('authToggle').textContent = isRegister
+  $('authSubmit').textContent = isRegister ? 'Create account'
+    : isForgot ? 'Generate reset link'
+    : isReset ? 'Reset password' : 'Log in';
+  $('authToggle').textContent = (isRegister || isForgot || isReset)
     ? 'Already have an account? Log in'
     : 'New here? Create an account';
-  $('authPassword').autocomplete = isRegister ? 'new-password' : 'current-password';
+  $('authPassword').placeholder = isReset ? 'New password (min 6 characters)'
+    : isRegister ? 'Password (min 6 characters)' : 'Password';
+  $('authPassword').autocomplete = (isRegister || isReset) ? 'new-password' : 'current-password';
   $('authNote').textContent = '';
   $('authNote').classList.remove('info');
 }
 
-$('authToggle').addEventListener('click', () =>
-  setAuthMode(authMode === 'register' ? 'login' : 'register'));
+$('authToggle').addEventListener('click', () => setAuthMode('login'));
+
+$('forgotLink').addEventListener('click', () => {
+  $('authEmail').value = lastEmail;
+  setAuthMode('forgot');
+});
+
+$('copyResetLink').addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText($('resetLink').href);
+    $('authNote').textContent = 'Reset link copied.';
+    $('authNote').classList.add('info');
+  } catch {
+    $('authNote').textContent = 'Select and copy the link above.';
+    $('authNote').classList.add('info');
+  }
+});
+
+$('useResetLink').addEventListener('click', () => {
+  setAuthMode('reset');
+  $('authPassword').focus();
+});
 
 $('authForm').addEventListener('submit', async (e) => {
   e.preventDefault();
@@ -132,17 +180,62 @@ $('authForm').addEventListener('submit', async (e) => {
   const email = $('authEmail').value.trim();
   const password = $('authPassword').value;
   const confirm = $('regConfirm').value;
+  lastEmail = email;
 
-  if (!EMAIL_RE.test(email)) { note.textContent = 'Enter a valid email address.'; return; }
-  if (password.length < 6) { note.textContent = 'Password must be at least 6 characters.'; return; }
-  if (authMode === 'register') {
-    if (!name) { note.textContent = 'Please enter your name.'; return; }
-    if (password !== confirm) { note.textContent = 'Passwords do not match.'; return; }
+  if (authMode !== 'reset' && !EMAIL_RE.test(email)) {
+    note.textContent = 'Enter a valid email address.';
+    return;
   }
+  if (authMode !== 'forgot') {
+    if (password.length < 6) { note.textContent = 'Password must be at least 6 characters.'; return; }
+    if ((authMode === 'register' || authMode === 'reset') && password !== confirm) {
+      note.textContent = 'Passwords do not match.';
+      return;
+    }
+  }
+  if (authMode === 'register' && !name) { note.textContent = 'Please enter your name.'; return; }
 
   const btn = $('authSubmit');
   btn.disabled = true;
   try {
+    if (authMode === 'forgot') {
+      const r = await fetch(`${API_BASE}/api/auth/forgot-password`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email }),
+      });
+      const data = await r.json();
+      if (!r.ok) { note.textContent = data.detail || `Error ${r.status}`; return; }
+      note.textContent = data.message || 'Reset link ready.';
+      note.classList.add('info');
+      if (data.reset_token) {
+        resetToken = data.reset_token;
+        const link = `${API_BASE}/chat?reset=${encodeURIComponent(resetToken)}`;
+        $('resetLink').href = link;
+        $('resetLink').textContent = link;
+        $('resetLinkBox').style.display = '';
+      }
+      return;
+    }
+    if (authMode === 'reset') {
+      const r = await fetch(`${API_BASE}/api/auth/reset-password`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ token: resetToken, password }),
+      });
+      const data = await r.json();
+      if (!r.ok) { note.textContent = data.detail || `Error ${r.status}`; return; }
+      resetToken = '';
+      $('authPassword').value = '';
+      $('regConfirm').value = '';
+      $('authEmail').value = lastEmail;
+      history.replaceState(null, '', location.pathname);
+      setAuthMode('login');
+      note.textContent = data.message || 'Password updated. Please log in.';
+      note.classList.add('info');
+      return;
+    }
+
     const url = authMode === 'register' ? '/api/auth/register' : '/api/auth/login';
     const body = authMode === 'register'
       ? { name, email, password }
