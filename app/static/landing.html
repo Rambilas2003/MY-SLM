@@ -94,7 +94,7 @@
       <h2 id="featuresTitle">Features</h2>
       <button class="modal-close" type="button" data-close aria-label="Close features">✕</button>
     </div>
-    <div class="feature-track" id="featureTrack">
+    <div class="feature-track">
       <article class="feature-card">
         <div class="f-icon">✍️</div>
         <div class="f-text">
@@ -117,10 +117,6 @@
         </div>
       </article>
     </div>
-    <div class="modal-foot">
-      <button class="scroll-btn" id="scrollLeft" type="button" aria-label="Previous features">←</button>
-      <button class="scroll-btn" id="scrollRight" type="button" aria-label="Next features">→</button>
-    </div>
   </div>
 </div>
 
@@ -132,7 +128,7 @@
       <h2 id="howTitle">How It Works</h2>
       <button class="modal-close" type="button" data-close aria-label="Close how it works">✕</button>
     </div>
-    <div class="how-track" id="howTrack">
+    <div class="how-track">
       <article class="feature-card how-card">
         <span class="step-n">1</span>
         <div class="f-text">
@@ -155,10 +151,6 @@
         </div>
       </article>
     </div>
-    <div class="modal-foot">
-      <button class="scroll-btn" id="howScrollLeft" type="button" aria-label="Previous steps">←</button>
-      <button class="scroll-btn" id="howScrollRight" type="button" aria-label="Next steps">→</button>
-    </div>
   </div>
 </div>
 
@@ -179,8 +171,6 @@ function openModal(id) {
   modal.setAttribute('aria-hidden', 'false');
   document.body.classList.add('modal-open');
   navLinks.classList.remove('open');
-  const track = modal.querySelector('.feature-track, .how-track');
-  if (track) track.scrollLeft = 0;
   const closeBtn = modal.querySelector('.modal-close');
   if (closeBtn) closeBtn.focus();
 }
@@ -207,15 +197,6 @@ document.addEventListener('keydown', (e) => {
 });
 if (location.hash === '#features') openModal('featuresModal');
 if (location.hash === '#how') openModal('howModal');
-
-document.getElementById('scrollLeft').addEventListener('click',
-  () => document.getElementById('featureTrack').scrollBy({ left: -540, behavior: 'smooth' }));
-document.getElementById('scrollRight').addEventListener('click',
-  () => document.getElementById('featureTrack').scrollBy({ left: 540, behavior: 'smooth' }));
-document.getElementById('howScrollLeft').addEventListener('click',
-  () => document.getElementById('howTrack').scrollBy({ left: -540, behavior: 'smooth' }));
-document.getElementById('howScrollRight').addEventListener('click',
-  () => document.getElementById('howTrack').scrollBy({ left: 540, behavior: 'smooth' }));
 </script>
 </body>
 </html>

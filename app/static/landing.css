@@ -240,27 +240,19 @@ body.modal-open { overflow: hidden; }
 .modal-close:hover { border-color: #c084fc; color: #d8b4fe; }
 
 .feature-track, .how-track {
-  display: flex;
-  gap: 20px;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  scrollbar-width: thin;
-  scrollbar-color: rgba(168, 85, 247, .6) transparent;
-  padding-bottom: 8px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
 }
-.feature-track::-webkit-scrollbar, .how-track::-webkit-scrollbar { height: 6px; }
-.feature-track::-webkit-scrollbar-thumb, .how-track::-webkit-scrollbar-thumb {
-  background: rgba(168, 85, 247, .6);
-  border-radius: 6px;
+@media (max-width: 960px) {
+  .feature-track, .how-track { grid-template-columns: 1fr; }
+  .modal-panel { max-height: 88vh; overflow-y: auto; }
 }
 .feature-card {
-  flex: 0 0 520px;
-  max-width: 100%;
-  scroll-snap-align: start;
   display: flex;
-  gap: 24px;
+  gap: 18px;
   align-items: flex-start;
-  padding: 30px 28px;
+  padding: 26px 22px;
   border-radius: 22px;
   background: linear-gradient(155deg, #231642, #180e30);
   border: 1px solid rgba(139, 116, 200, .24);
@@ -282,19 +274,8 @@ body.modal-open { overflow: hidden; }
   border: 1px solid rgba(192, 132, 252, .4);
   box-shadow: 0 8px 24px rgba(124, 58, 237, .4);
 }
-.f-text h4 { margin: 2px 0 12px; font-size: 1.4rem; font-weight: 800; letter-spacing: -.02em; color: #fff; }
-.f-text p { margin: 0; font-size: 1.05rem; line-height: 1.6; color: #c9bce8; }
-.modal-foot { display: flex; justify-content: flex-end; gap: 8px; margin-top: 12px; }
-.scroll-btn {
-  width: 36px; height: 36px;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, .06);
-  border: 1px solid var(--glass-border);
-  color: var(--text);
-  font-size: 1rem;
-  cursor: pointer;
-}
-.scroll-btn:hover { border-color: #c084fc; color: #d8b4fe; }
+.f-text h4 { margin: 2px 0 12px; font-size: 1.3rem; font-weight: 800; letter-spacing: -.02em; color: #fff; }
+.f-text p { margin: 0; font-size: 1rem; line-height: 1.6; color: #c9bce8; }
 
 /* ---- how it works ---- */
 .how { max-width: 1120px; margin: 70px auto 0; padding: 0 24px; text-align: center; scroll-margin-top: 40px; }
@@ -351,7 +332,7 @@ body.modal-open { overflow: hidden; }
   }
   .modal { padding: 12px; }
   .modal-panel { padding: 18px 14px; border-radius: 20px; }
-  .feature-card { flex: 0 0 88%; padding: 20px; gap: 16px; }
+  .feature-card { padding: 20px; gap: 16px; }
   .f-icon { width: 52px; height: 52px; flex-basis: 52px; font-size: 26px; }
   .f-text h4 { font-size: 1.15rem; }
   .f-text p { font-size: .95rem; }
